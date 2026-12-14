@@ -1,26 +1,38 @@
 {
-  "generated_at": "2026-12-11T23:22:26+09:00",
+  "generated_at": "2026-12-14T11:35:25+09:00",
   "mode": "LO",
   "summary": {
     "pf": null,
-    "wins": 39,
-    "losses": 44,
+    "wins": 34,
+    "losses": 38,
     "win_rate": null,
-    "total_income": -729400,
-    "symbol_count": 90,
-    "neutral_count": 4,
-    "source_file": "Y0_PF0.378_W39L67_rate36.79_all-729400.csv"
+    "total_income": -758300,
+    "symbol_count": 84,
+    "neutral_count": 7,
+    "source_file": "Y0_PF0.365_W34L61_rate35.79_all-758300.csv"
   },
   "symbols": [
+    {
+      "code": "1928",
+      "name": "積水ハウス",
+      "industry": "nan",
+      "incomes": 0,
+      "pf": 0.0,
+      "winlose": "W0L0",
+      "win_per": 0,
+      "plus_gain": 0,
+      "minus_gain": 0,
+      "last_notify_date": "2026-12-14"
+    },
     {
       "code": "2782",
       "name": "セリア",
       "industry": "nan",
-      "incomes": 31000,
-      "pf": 70.5,
-      "winlose": "W1L0",
-      "win_per": 100,
-      "plus_gain": 7050,
+      "incomes": 0,
+      "pf": 0.0,
+      "winlose": "W0L0",
+      "win_per": 0,
+      "plus_gain": 0,
       "minus_gain": 0,
       "last_notify_date": "2026-12-11"
     },
@@ -64,12 +76,12 @@
       "code": "1419",
       "name": "タマホーム",
       "industry": "nan",
-      "incomes": -1900,
+      "incomes": 0,
       "pf": 0.0,
-      "winlose": "W0L1",
+      "winlose": "W0L0",
       "win_per": 0,
       "plus_gain": 0,
-      "minus_gain": 670,
+      "minus_gain": 0,
       "last_notify_date": "2026-12-08"
     },
     {
@@ -568,12 +580,12 @@
       "code": "1662",
       "name": "石油資源開発",
       "industry": "nan",
-      "incomes": 4400,
-      "pf": 10.9,
-      "winlose": "W1L1",
-      "win_per": 50,
+      "incomes": 4900,
+      "pf": 31.8,
+      "winlose": "W1L0",
+      "win_per": 100,
       "plus_gain": 3180,
-      "minus_gain": 290,
+      "minus_gain": 0,
       "last_notify_date": "2026-11-18"
     },
     {
@@ -817,6 +829,18 @@
       "last_notify_date": "2026-11-12"
     },
     {
+      "code": "7282",
+      "name": "豊田合成",
+      "industry": "nan",
+      "incomes": 7400,
+      "pf": 68.6,
+      "winlose": "W1L0",
+      "win_per": 100,
+      "plus_gain": 6859,
+      "minus_gain": 0,
+      "last_notify_date": "2026-11-12"
+    },
+    {
       "code": "7988",
       "name": "ニフコ",
       "industry": "nan",
@@ -925,18 +949,6 @@
       "last_notify_date": "2026-11-06"
     },
     {
-      "code": "8088",
-      "name": "岩谷産業",
-      "industry": "nan",
-      "incomes": -11400,
-      "pf": 0.0,
-      "winlose": "W0L1",
-      "win_per": 0,
-      "plus_gain": 0,
-      "minus_gain": 6190,
-      "last_notify_date": "2026-11-06"
-    },
-    {
       "code": "9449",
       "name": "ＧＭＯインターネットグループ",
       "industry": "nan",
@@ -952,12 +964,12 @@
       "code": "2379",
       "name": "ディップ",
       "industry": "nan",
-      "incomes": -1700,
-      "pf": 0.9,
-      "winlose": "W1L1",
-      "win_per": 50,
+      "incomes": 12800,
+      "pf": 81.3,
+      "winlose": "W1L0",
+      "win_per": 100,
       "plus_gain": 8130,
-      "minus_gain": 9530,
+      "minus_gain": 0,
       "last_notify_date": "2026-11-05"
     },
     {
@@ -985,18 +997,6 @@
       "last_notify_date": "2026-11-02"
     },
     {
-      "code": "8174",
-      "name": "日本瓦斯",
-      "industry": "nan",
-      "incomes": -7500,
-      "pf": 0.0,
-      "winlose": "W0L1",
-      "win_per": 0,
-      "plus_gain": 0,
-      "minus_gain": 8940,
-      "last_notify_date": "2026-11-02"
-    },
-    {
       "code": "7733",
       "name": "オリンパス",
       "industry": "nan",
@@ -1009,54 +1009,6 @@
       "last_notify_date": "2026-10-30"
     },
     {
-      "code": "7282",
-      "name": "豊田合成",
-      "industry": "nan",
-      "incomes": -10600,
-      "pf": 0.0,
-      "winlose": "W0L1",
-      "win_per": 0,
-      "plus_gain": 0,
-      "minus_gain": 11160,
-      "last_notify_date": "2026-10-29"
-    },
-    {
-      "code": "5076",
-      "name": "インフロニア・ホールディングス",
-      "industry": "nan",
-      "incomes": 2200,
-      "pf": 9.6,
-      "winlose": "W1L0",
-      "win_per": 100,
-      "plus_gain": 960,
-      "minus_gain": 0,
-      "last_notify_date": "2026-10-28"
-    },
-    {
-      "code": "8194",
-      "name": "ライフコーポレーション",
-      "industry": "nan",
-      "incomes": 11800,
-      "pf": 47.7,
-      "winlose": "W1L0",
-      "win_per": 100,
-      "plus_gain": 4770,
-      "minus_gain": 0,
-      "last_notify_date": "2026-10-27"
-    },
-    {
-      "code": "1719",
-      "name": "安藤ハザマ",
-      "industry": "nan",
-      "incomes": 7300,
-      "pf": 40.8,
-      "winlose": "W1L0",
-      "win_per": 100,
-      "plus_gain": 4079,
-      "minus_gain": 0,
-      "last_notify_date": "2026-10-27"
-    },
-    {
       "code": "7912",
       "name": "大日本印刷",
       "industry": "nan",
@@ -1067,119 +1019,197 @@
       "plus_gain": 0,
       "minus_gain": 210,
       "last_notify_date": "2026-10-26"
-    },
-    {
-      "code": "3107",
-      "name": "ダイワボウホールディングス",
-      "industry": "nan",
-      "incomes": 18200,
-      "pf": 48.6,
-      "winlose": "W1L0",
-      "win_per": 100,
-      "plus_gain": 4860,
-      "minus_gain": 0,
-      "last_notify_date": "2026-10-23"
-    },
-    {
-      "code": "1925",
-      "name": "大和ハウス工業",
-      "industry": "nan",
-      "incomes": 12200,
-      "pf": 53.5,
-      "winlose": "W1L0",
-      "win_per": 100,
-      "plus_gain": 5350,
-      "minus_gain": 0,
-      "last_notify_date": "2026-10-20"
     }
   ],
   "today": {
-    "trade_date": "2026-12-11",
+    "trade_date": "2026-12-14",
     "new_buy": [
       {
-        "code": "2782",
-        "name": "セリア",
+        "code": "1928",
+        "name": "積水ハウス",
         "mark": "新買",
-        "close": 3675,
-        "rsi": 26.36,
-        "rci": -86.67,
+        "close": 3323,
+        "rsi": 45.59,
+        "rci": -90.0,
         "rci_turn": true,
         "quality": {
-          "code": "2782",
-          "stars": 2,
-          "background": "11月度の月次売上高において既存店売上高が前年同月比101.6％にとどまり、これまでの好調推移から増収率が急減速したことが嫌気されて下落しています。特にこれまで売上を牽引してきたデザインシールなどのヒット商品の需要が一服したとの見方が広がり、下期計画の達成や業績モメンタムの悪化懸念から売りが膨らんでいます。",
+          "code": "1928",
+          "stars": 4,
+          "background": "一過性の要因による下落である。2027年1月期第3四半期累計の連結営業利益が大幅増益となるなど本業の業績は極めて好調に推移しているものの、市場が期待していた通期業績予想の上方修正が見送られたことで、短期的な出尽くし感から利益確定売りに押されている。通期計画の達成に向けた進捗は盤石であり、業績の根幹を損なう悪材料ではないため、好決算通過に伴う一時的な押し目形成と判断される。",
           "risk_factors": [
-            "シール関連など主力ヒット商材の一服による既存店客数のさらなる減少",
-            "為替の円安推移や原材料価格高騰による売上総利益率の悪化",
-            "100円均一価格維持による人件費・物流費上昇分の吸収遅れ"
+            "米欧など海外住宅市場における金利高止まりに伴う販売鈍化リスク",
+            "国内における建築資材価格・労務費の上昇による利益率の圧迫懸念",
+            "通期業績上方修正の見送りによる短期的な資金流入の一服"
           ],
           "confidence": "high",
           "sources": [
-            "https://www.release.tdnet.info/inbs/140120261207592340.pdf",
-            "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBmaldwc2VPT3FIVjFaQi10WjhZa1ltUTZhSTFPYy02eXlOU0ZZVDMtZW5YSlIyWWVIWGJObVVjZ3FaY2l0eUtqZEltRXBnRlptSjY3a2FNQ2hfQjJ4Uy1KU1RqaTBqYnJzdDRmazdKeHJrUkVKa0I3NTBfOHJvdHJGY0NyYnc?oc=5"
+            "https://www.release.tdnet.info/inbs/140120261209594056.pdf",
+            "https://www.release.tdnet.info/inbs/140120261209594102.pdf"
           ],
-          "material_analysis": "11月既存店売上高の伸び鈍化（前年比1.6％増）および主力商材の販売減速が明確な悪材料として意識され、過度な成長期待が剥落して大幅下落につながっています。",
-          "fundamental_summary": "財務面では自己資本比率が高く実質無借金経営を継続しており、ROE18.5％と資本効率も優秀です。しかし予想PERは約25.6倍と小売業態としては割高感があり、成長継続が株価の前提となっていました。100円均一モデルの特性上、円安や原材料高による原価上昇を価格転嫁しづらいため、客数増や増収ペースの鈍化はダイレクトに利益率を圧迫するリスクがあります。年間配当80円（利回り約2.2％）で配当性向約32％と一定の還元水準にはあるものの、株価の下値防衛力としては弱く、業績動向への警戒が勝る状況です。",
-          "technical_view": "急落に伴い主要な移動平均線を下抜けしており、節目となる3,500円付近が下値サポートとして意識される水準です。上値は急落前の節目である3,800円前後が強い抵抗帯として意識されます。",
+          "drop_pattern": "one_off",
+          "drop_strength": "strong",
+          "material_analysis": "第3四半期累計で営業益が大幅増と好決算を開示した一方、通期計画据え置きが短期的な利確売りを誘引した。代表取締役の異動も開示されたが、本業の収益基盤や財務健全性は損なわれていない。",
+          "fundamental_summary": "予想PER8.8倍、PBR0.98倍と解散価値をわずかに下回る割安なバリュエーション水準にある。配当利回りは4.51%（年間146円）とインカムゲインの魅力が極めて高く、配当性向も約37.7%と株主還元の余力は十分である。ROEは12.03%と資本効率が高く、住宅・不動産業界大手の強固な財務体質と高収益性を両立している。次回本決算発表（2027年3月予定）まで業績進捗の良さを背景にした底堅い推移が期待できる。",
+          "technical_view": "株価は3,300円台前半に位置しており、PBR1倍水準の節目となる3,300円台近辺が強固な下値サポート帯として意識される。反発局面では直近の心理的節目となる3,500円やアナリスト目標株価水準である3,700円処が上値抵抗線となる。",
           "watch_points": [
-            "12月度以降の月次売上高における既存店売上および客数の回復ペース",
-            "下期計画の進捗状況と原価率抑制に向けた商品開発・構成の見直し"
+            "第4四半期の進捗に伴う通期計画の上振れ着地や期末配当の増額可能性",
+            "新体制下における海外事業の成長戦略および次期ガイダンスの水準"
           ],
-          "valuation_view": "expensive",
+          "valuation_view": "cheap",
           "dividend": {
-            "annual_yen": 80,
-            "yield_pct": 2.16,
-            "ex_date": "2027-03-30",
-            "payout_ratio_pct": 32.24
+            "annual_yen": 146,
+            "yield_pct": 4.51,
+            "ex_date": "2027-01-28",
+            "payout_ratio_pct": 37.72
           },
           "earnings": {
-            "announcement_date": "2025-07-29",
-            "announcement_date_end": "2025-08-04",
-            "fiscal_year_end": "2027-03-31",
-            "fiscal_month": 3
+            "announcement_date": "2027-03-11",
+            "fiscal_year_end": "2027-01-31",
+            "fiscal_month": 1,
+            "is_estimate": true
           },
           "valuation": {
-            "sector": "Consumer Defensive",
-            "industry": "Discount Stores",
-            "per": 14.8,
-            "forward_per": 25.6,
-            "pbr": 2.34,
-            "psr": 0.84,
-            "market_cap_oku": 2303,
-            "price_yen": 3675,
-            "target_price_yen": 4521,
-            "target_upside_pct": 23.0,
-            "revenue_growth_pct": 13.4,
-            "earnings_growth_pct": 44.5,
-            "profit_margin_pct": 6.25,
-            "roe_pct": 18.51,
-            "debt_to_equity": 0.7
+            "sector": "Consumer Cyclical",
+            "industry": "Residential Construction",
+            "per": 8.7,
+            "forward_per": 8.8,
+            "pbr": 0.98,
+            "psr": 0.51,
+            "market_cap_oku": 21508,
+            "price_yen": 3317,
+            "target_price_yen": 3716,
+            "target_upside_pct": 12.0,
+            "revenue_growth_pct": 11.1,
+            "earnings_growth_pct": -17.7,
+            "profit_margin_pct": 5.82,
+            "roe_pct": 12.03,
+            "debt_to_equity": 77.2
           },
-          "shareholder_benefit": "なし"
+          "shareholder_benefit": "新潟県魚沼産コシヒカリ。1000株以上。権利確定1月。",
+          "shareholder_benefit_detail": {
+            "source": "minkabu",
+            "kind": "新潟県魚沼産コシヒカリ",
+            "month": "1",
+            "yield_pct": "---、配当利回りは4.37",
+            "min_shares": 1000,
+            "programs": [
+              {
+                "title": "新潟県魚沼産コシヒカリ",
+                "tiers": [
+                  {
+                    "shares": "1,000株以上",
+                    "content": "5㎏",
+                    "note": "※魚沼産コシヒカリ（新米）の収穫状況等により、贈呈品を魚沼産以外のコシヒカリ（新米）に変更することがある。 ■贈呈時期 毎年10月下旬から11月初旬にかけて贈呈。"
+                  }
+                ]
+              }
+            ],
+            "summary": "新潟県魚沼産コシヒカリ。1000株以上。権利確定1月。",
+            "text": "新潟県魚沼産コシヒカリ。1000株以上。権利確定1月\n・1,000株以上: 5㎏（※魚沼産コシヒカリ（新米）の収穫状況等により、贈呈品を魚沼産以外のコシヒカリ（新米）に変更することがある。 ■贈呈時期 毎年10月下旬から11月初旬にかけて贈呈。）"
+          }
         },
         "rsi_ok": false,
         "rci_ok": true
       }
     ],
-    "sellback": [
-      {
-        "code": "3038",
-        "name": "神戸物産",
-        "mark": "返売",
-        "close": 2811,
-        "rsi": 61.77,
-        "rci": 26.67,
-        "rci_turn": false,
-        "rsi_ok": false,
-        "rci_ok": false
-      }
-    ],
+    "sellback": [],
     "new_buy_count": 1,
     "rsi_oversold_count": 0,
     "recommended": []
   },
   "daily": {
     "days": [
+      {
+        "date": "2026-12-14",
+        "pnl": 0,
+        "new_buy_count": 1,
+        "sellback_count": 0,
+        "new_buy": [
+          {
+            "code": "1928",
+            "name": "積水ハウス",
+            "mark": "新買",
+            "close": 3323,
+            "quality": {
+              "code": "1928",
+              "stars": 4,
+              "background": "一過性の要因による下落である。2027年1月期第3四半期累計の連結営業利益が大幅増益となるなど本業の業績は極めて好調に推移しているものの、市場が期待していた通期業績予想の上方修正が見送られたことで、短期的な出尽くし感から利益確定売りに押されている。通期計画の達成に向けた進捗は盤石であり、業績の根幹を損なう悪材料ではないため、好決算通過に伴う一時的な押し目形成と判断される。",
+              "risk_factors": [
+                "米欧など海外住宅市場における金利高止まりに伴う販売鈍化リスク",
+                "国内における建築資材価格・労務費の上昇による利益率の圧迫懸念",
+                "通期業績上方修正の見送りによる短期的な資金流入の一服"
+              ],
+              "confidence": "high",
+              "sources": [
+                "https://www.release.tdnet.info/inbs/140120261209594056.pdf",
+                "https://www.release.tdnet.info/inbs/140120261209594102.pdf"
+              ],
+              "drop_pattern": "one_off",
+              "drop_strength": "strong",
+              "material_analysis": "第3四半期累計で営業益が大幅増と好決算を開示した一方、通期計画据え置きが短期的な利確売りを誘引した。代表取締役の異動も開示されたが、本業の収益基盤や財務健全性は損なわれていない。",
+              "fundamental_summary": "予想PER8.8倍、PBR0.98倍と解散価値をわずかに下回る割安なバリュエーション水準にある。配当利回りは4.51%（年間146円）とインカムゲインの魅力が極めて高く、配当性向も約37.7%と株主還元の余力は十分である。ROEは12.03%と資本効率が高く、住宅・不動産業界大手の強固な財務体質と高収益性を両立している。次回本決算発表（2027年3月予定）まで業績進捗の良さを背景にした底堅い推移が期待できる。",
+              "technical_view": "株価は3,300円台前半に位置しており、PBR1倍水準の節目となる3,300円台近辺が強固な下値サポート帯として意識される。反発局面では直近の心理的節目となる3,500円やアナリスト目標株価水準である3,700円処が上値抵抗線となる。",
+              "watch_points": [
+                "第4四半期の進捗に伴う通期計画の上振れ着地や期末配当の増額可能性",
+                "新体制下における海外事業の成長戦略および次期ガイダンスの水準"
+              ],
+              "valuation_view": "cheap",
+              "dividend": {
+                "annual_yen": 146,
+                "yield_pct": 4.51,
+                "ex_date": "2027-01-28",
+                "payout_ratio_pct": 37.72
+              },
+              "earnings": {
+                "announcement_date": "2027-03-11",
+                "fiscal_year_end": "2027-01-31",
+                "fiscal_month": 1,
+                "is_estimate": true
+              },
+              "valuation": {
+                "sector": "Consumer Cyclical",
+                "industry": "Residential Construction",
+                "per": 8.7,
+                "forward_per": 8.8,
+                "pbr": 0.98,
+                "psr": 0.51,
+                "market_cap_oku": 21501,
+                "price_yen": 3316,
+                "target_price_yen": 3716,
+                "target_upside_pct": 12.1,
+                "revenue_growth_pct": 11.1,
+                "earnings_growth_pct": -17.7,
+                "profit_margin_pct": 5.82,
+                "roe_pct": 12.03,
+                "debt_to_equity": 77.2
+              },
+              "shareholder_benefit": "新潟県魚沼産コシヒカリ。1000株以上。権利確定1月。",
+              "shareholder_benefit_detail": {
+                "source": "minkabu",
+                "kind": "新潟県魚沼産コシヒカリ",
+                "month": "1",
+                "yield_pct": "---、配当利回りは4.37",
+                "min_shares": 1000,
+                "programs": [
+                  {
+                    "title": "新潟県魚沼産コシヒカリ",
+                    "tiers": [
+                      {
+                        "shares": "1,000株以上",
+                        "content": "5㎏",
+                        "note": "※魚沼産コシヒカリ（新米）の収穫状況等により、贈呈品を魚沼産以外のコシヒカリ（新米）に変更することがある。 ■贈呈時期 毎年10月下旬から11月初旬にかけて贈呈。"
+                      }
+                    ]
+                  }
+                ],
+                "summary": "新潟県魚沼産コシヒカリ。1000株以上。権利確定1月。",
+                "text": "新潟県魚沼産コシヒカリ。1000株以上。権利確定1月\n・1,000株以上: 5㎏（※魚沼産コシヒカリ（新米）の収穫状況等により、贈呈品を魚沼産以外のコシヒカリ（新米）に変更することがある。 ■贈呈時期 毎年10月下旬から11月初旬にかけて贈呈。）"
+              }
+            }
+          }
+        ],
+        "sellback": []
+      },
       {
         "date": "2026-12-11",
         "pnl": -1500,
@@ -1215,7 +1245,7 @@
               "valuation_view": "expensive",
               "dividend": {
                 "annual_yen": 80,
-                "yield_pct": 2.16,
+                "yield_pct": 2.18,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 32.24
               },
@@ -1228,14 +1258,14 @@
               "valuation": {
                 "sector": "Consumer Defensive",
                 "industry": "Discount Stores",
-                "per": 14.8,
-                "forward_per": 25.6,
-                "pbr": 2.34,
-                "psr": 0.84,
-                "market_cap_oku": 2303,
-                "price_yen": 3675,
+                "per": 14.9,
+                "forward_per": 25.7,
+                "pbr": 2.35,
+                "psr": 0.85,
+                "market_cap_oku": 2316,
+                "price_yen": 3695,
                 "target_price_yen": 4521,
-                "target_upside_pct": 23.0,
+                "target_upside_pct": 22.4,
                 "revenue_growth_pct": 13.4,
                 "earnings_growth_pct": 44.5,
                 "profit_margin_pct": 6.25,
@@ -1577,7 +1607,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 36,
-                "yield_pct": 3.99,
+                "yield_pct": 4.06,
                 "ex_date": "2027-02-25",
                 "payout_ratio_pct": 29.29
               },
@@ -1591,14 +1621,14 @@
               "valuation": {
                 "sector": "Consumer Cyclical",
                 "industry": "Auto & Truck Dealerships",
-                "per": 7.4,
-                "forward_per": 5.9,
-                "pbr": 0.96,
+                "per": 7.6,
+                "forward_per": 6.0,
+                "pbr": 0.98,
                 "psr": 0.15,
-                "market_cap_oku": 884,
-                "price_yen": 880,
+                "market_cap_oku": 904,
+                "price_yen": 900,
                 "target_price_yen": 1225,
-                "target_upside_pct": 39.2,
+                "target_upside_pct": 36.1,
                 "revenue_growth_pct": 17.8,
                 "earnings_growth_pct": -12.4,
                 "profit_margin_pct": 1.97,
@@ -1610,7 +1640,7 @@
                 "source": "minkabu",
                 "kind": "デジタルギフト",
                 "month": "2",
-                "yield_pct": "---、配当利回りは3.57",
+                "yield_pct": "---、配当利回りは3.49",
                 "min_shares": 100,
                 "programs": [
                   {
@@ -1671,7 +1701,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 66,
-                "yield_pct": 3.85,
+                "yield_pct": 3.97,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 29.19
               },
@@ -1683,14 +1713,14 @@
               "valuation": {
                 "sector": "Industrials",
                 "industry": "Conglomerates",
-                "per": 7.3,
+                "per": 7.4,
                 "forward_per": 4.0,
-                "pbr": 0.71,
+                "pbr": 0.72,
                 "psr": 0.11,
-                "market_cap_oku": 3186,
-                "price_yen": 1661,
+                "market_cap_oku": 3195,
+                "price_yen": 1672,
                 "target_price_yen": 1983,
-                "target_upside_pct": 19.4,
+                "target_upside_pct": 18.6,
                 "revenue_growth_pct": 18.6,
                 "earnings_growth_pct": 76.7,
                 "profit_margin_pct": 1.56,
@@ -1896,7 +1926,7 @@
               "valuation_view": "expensive",
               "dividend": {
                 "annual_yen": 16,
-                "yield_pct": 1.55,
+                "yield_pct": 1.59,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 34.03
               },
@@ -1909,14 +1939,14 @@
               "valuation": {
                 "sector": "Consumer Cyclical",
                 "industry": "Specialty Retail",
-                "per": 21.4,
-                "forward_per": 7.7,
-                "pbr": 6.83,
-                "psr": 5.7,
-                "market_cap_oku": 12195,
-                "price_yen": 1005,
+                "per": 22.3,
+                "forward_per": 7.8,
+                "pbr": 6.96,
+                "psr": 5.8,
+                "market_cap_oku": 12426,
+                "price_yen": 1024,
                 "target_price_yen": 1508,
-                "target_upside_pct": 50.0,
+                "target_upside_pct": 47.3,
                 "revenue_growth_pct": 24.9,
                 "earnings_growth_pct": 1.5,
                 "profit_margin_pct": 26.29,
@@ -2269,9 +2299,9 @@
       },
       {
         "date": "2026-11-12",
-        "pnl": -39500,
+        "pnl": -32100,
         "new_buy_count": 1,
-        "sellback_count": 5,
+        "sellback_count": 6,
         "new_buy": [
           {
             "code": "1605",
@@ -2308,6 +2338,13 @@
             "mark": "返売",
             "close": 2527,
             "pnl": 12500
+          },
+          {
+            "code": "7282",
+            "name": "豊田合成",
+            "mark": "返売",
+            "close": 1078,
+            "pnl": 7400
           },
           {
             "code": "7988",
@@ -2354,7 +2391,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 75,
-                "yield_pct": 4.37,
+                "yield_pct": 4.56,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 32.15
               },
@@ -2366,14 +2403,14 @@
               "valuation": {
                 "sector": "Basic Materials",
                 "industry": "Specialty Chemicals",
-                "per": 7.0,
-                "forward_per": 3.6,
-                "pbr": 0.67,
-                "psr": 0.32,
-                "market_cap_oku": 5940,
-                "price_yen": 1643,
+                "per": 7.2,
+                "forward_per": 3.7,
+                "pbr": 0.68,
+                "psr": 0.33,
+                "market_cap_oku": 6057,
+                "price_yen": 1676,
                 "target_price_yen": 2377,
-                "target_upside_pct": 44.7,
+                "target_upside_pct": 41.8,
                 "revenue_growth_pct": 30.3,
                 "earnings_growth_pct": 2.91,
                 "profit_margin_pct": 4.65,
@@ -2442,7 +2479,7 @@
               "valuation_view": "expensive",
               "dividend": {
                 "annual_yen": 56,
-                "yield_pct": 1.93,
+                "yield_pct": 1.99,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 45.9
               },
@@ -2455,14 +2492,14 @@
               "valuation": {
                 "sector": "Industrials",
                 "industry": "Conglomerates",
-                "per": 23.5,
-                "forward_per": 31.4,
-                "pbr": 1.09,
-                "psr": 1.65,
-                "market_cap_oku": 35535,
-                "price_yen": 2810,
+                "per": 23.9,
+                "forward_per": 31.9,
+                "pbr": 1.11,
+                "psr": 1.68,
+                "market_cap_oku": 36136,
+                "price_yen": 2858,
                 "target_price_yen": 3638,
-                "target_upside_pct": 29.5,
+                "target_upside_pct": 27.3,
                 "revenue_growth_pct": 7.7,
                 "earnings_growth_pct": -23.7,
                 "profit_margin_pct": 7.36,
@@ -2474,7 +2511,7 @@
                 "source": "minkabu",
                 "kind": "QUOカード、カタログギフト",
                 "month": "3",
-                "yield_pct": "---、配当利回りは1.99",
+                "yield_pct": "---、配当利回りは1.96",
                 "min_shares": 100,
                 "programs": [
                   {
@@ -2599,7 +2636,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 75,
-                "yield_pct": 2.89,
+                "yield_pct": 2.91,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 42.34
               },
@@ -2612,14 +2649,14 @@
               "valuation": {
                 "sector": "Industrials",
                 "industry": "Engineering & Construction",
-                "per": 14.5,
-                "forward_per": 21.7,
-                "pbr": 1.49,
-                "psr": 0.64,
-                "market_cap_oku": 5219,
-                "price_yen": 2574,
+                "per": 14.6,
+                "forward_per": 21.9,
+                "pbr": 1.5,
+                "psr": 0.65,
+                "market_cap_oku": 5244,
+                "price_yen": 2591,
                 "target_price_yen": 2950,
-                "target_upside_pct": 14.6,
+                "target_upside_pct": 13.9,
                 "revenue_growth_pct": 4.4,
                 "earnings_growth_pct": 31.2,
                 "profit_margin_pct": 4.45,
@@ -2691,7 +2728,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 74,
-                "yield_pct": 2.78,
+                "yield_pct": 2.83,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 39.3
               },
@@ -2703,14 +2740,14 @@
               "valuation": {
                 "sector": "Basic Materials",
                 "industry": "Specialty Chemicals",
-                "per": 14.3,
-                "forward_per": 15.8,
-                "pbr": 1.95,
-                "psr": 2.01,
-                "market_cap_oku": 5806,
-                "price_yen": 2614,
+                "per": 14.5,
+                "forward_per": 16.0,
+                "pbr": 1.97,
+                "psr": 2.04,
+                "market_cap_oku": 5881,
+                "price_yen": 2648,
                 "target_price_yen": 3600,
-                "target_upside_pct": 37.7,
+                "target_upside_pct": 36.0,
                 "revenue_growth_pct": 33.0,
                 "earnings_growth_pct": 42.1,
                 "profit_margin_pct": 14.6,
@@ -2901,7 +2938,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 45,
-                "yield_pct": 2.92,
+                "yield_pct": 2.99,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 30.21
               },
@@ -2913,14 +2950,14 @@
               "valuation": {
                 "sector": "Energy",
                 "industry": "Oil & Gas E&P",
-                "per": 6.7,
-                "forward_per": 10.0,
-                "pbr": 0.61,
-                "psr": 1.19,
-                "market_cap_oku": 3858,
-                "price_yen": 1507,
-                "target_price_yen": 1935,
-                "target_upside_pct": 28.4,
+                "per": 6.6,
+                "forward_per": 9.8,
+                "pbr": 0.6,
+                "psr": 1.16,
+                "market_cap_oku": 3779,
+                "price_yen": 1476,
+                "target_price_yen": 1905,
+                "target_upside_pct": 29.1,
                 "revenue_growth_pct": 2.6,
                 "earnings_growth_pct": 1.43,
                 "profit_margin_pct": 17.6,
@@ -2965,9 +3002,9 @@
       },
       {
         "date": "2026-11-06",
-        "pnl": -61000,
+        "pnl": -49600,
         "new_buy_count": 0,
-        "sellback_count": 4,
+        "sellback_count": 3,
         "new_buy": [],
         "sellback": [
           {
@@ -2983,13 +3020,6 @@
             "mark": "返売",
             "close": 1565,
             "pnl": -2200
-          },
-          {
-            "code": "8088",
-            "name": "岩谷産業",
-            "mark": "返売",
-            "close": 1843,
-            "pnl": -11400
           },
           {
             "code": "9449",
@@ -3060,7 +3090,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 60,
-                "yield_pct": 1.48,
+                "yield_pct": 1.52,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 38.64
               },
@@ -3073,14 +3103,14 @@
               "valuation": {
                 "sector": "Technology",
                 "industry": "Information Technology Services",
-                "per": 25.7,
-                "forward_per": 26.1,
-                "pbr": 3.34,
-                "psr": 1.9,
-                "market_cap_oku": 67753,
-                "price_yen": 3955,
-                "target_price_yen": 4819,
-                "target_upside_pct": 21.8,
+                "per": 25.1,
+                "forward_per": 25.4,
+                "pbr": 3.26,
+                "psr": 1.86,
+                "market_cap_oku": 66092,
+                "price_yen": 3858,
+                "target_price_yen": 4858,
+                "target_upside_pct": 25.9,
                 "revenue_growth_pct": 3.7,
                 "earnings_growth_pct": -51.8,
                 "profit_margin_pct": 7.58,
@@ -3167,9 +3197,9 @@
       },
       {
         "date": "2026-11-02",
-        "pnl": -11900,
+        "pnl": -4400,
         "new_buy_count": 0,
-        "sellback_count": 3,
+        "sellback_count": 2,
         "new_buy": [],
         "sellback": [
           {
@@ -3185,13 +3215,6 @@
             "mark": "返売",
             "close": 1663,
             "pnl": -16700
-          },
-          {
-            "code": "8174",
-            "name": "日本瓦斯",
-            "mark": "返売",
-            "close": 839,
-            "pnl": -7500
           }
         ]
       },
@@ -3232,7 +3255,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 35,
-                "yield_pct": 1.22,
+                "yield_pct": 1.25,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 51.15
               },
@@ -3245,14 +3268,14 @@
               "valuation": {
                 "sector": "Consumer Defensive",
                 "industry": "Confectioners",
-                "per": 31.8,
-                "forward_per": 30.4,
-                "pbr": 8.88,
-                "psr": 5.24,
-                "market_cap_oku": 4328,
-                "price_yen": 2802,
+                "per": 32.3,
+                "forward_per": 30.9,
+                "pbr": 9.01,
+                "psr": 5.31,
+                "market_cap_oku": 4392,
+                "price_yen": 2842,
                 "target_price_yen": 3233,
-                "target_upside_pct": 15.4,
+                "target_upside_pct": 13.8,
                 "revenue_growth_pct": 11.5,
                 "earnings_growth_pct": 22.1,
                 "profit_margin_pct": 16.44,
@@ -3263,7 +3286,7 @@
                 "source": "minkabu",
                 "kind": "自社グループ製品詰合せ",
                 "month": "3",
-                "yield_pct": "1.04",
+                "yield_pct": "1.07",
                 "min_shares": 100,
                 "programs": [
                   {
@@ -3323,14 +3346,14 @@
               "valuation": {
                 "sector": "Consumer Cyclical",
                 "industry": "Auto Parts",
-                "per": 29.9,
-                "forward_per": 9.8,
-                "pbr": 0.73,
-                "psr": 0.29,
-                "market_cap_oku": 15239,
-                "price_yen": 2228,
+                "per": 30.8,
+                "forward_per": 10.0,
+                "pbr": 0.75,
+                "psr": 0.3,
+                "market_cap_oku": 15687,
+                "price_yen": 2294,
                 "target_price_yen": 2508,
-                "target_upside_pct": 12.6,
+                "target_upside_pct": 9.3,
                 "revenue_growth_pct": 6.9,
                 "earnings_growth_pct": -37.5,
                 "profit_margin_pct": 2.86,
@@ -3375,7 +3398,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 64,
-                "yield_pct": 3.0,
+                "yield_pct": 3.04,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 38.47
               },
@@ -3387,14 +3410,14 @@
               "valuation": {
                 "sector": "Consumer Cyclical",
                 "industry": "Apparel Manufacturing",
-                "per": 12.7,
+                "per": 12.8,
                 "forward_per": 3.5,
-                "pbr": 2.2,
-                "psr": 2.09,
-                "market_cap_oku": 2884,
-                "price_yen": 2107,
+                "pbr": 2.22,
+                "psr": 2.11,
+                "market_cap_oku": 2917,
+                "price_yen": 2131,
                 "target_price_yen": 2660,
-                "target_upside_pct": 26.2,
+                "target_upside_pct": 24.8,
                 "revenue_growth_pct": 2.5,
                 "earnings_growth_pct": -9.1,
                 "profit_margin_pct": 16.52,
@@ -3406,7 +3429,7 @@
                 "source": "minkabu",
                 "kind": "自社商品、自社ＥＣサイト割引",
                 "month": "3",
-                "yield_pct": "---、配当利回りは3.32",
+                "yield_pct": "---、配当利回りは3.28",
                 "min_shares": 100,
                 "programs": [
                   {
@@ -3475,7 +3498,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 84,
-                "yield_pct": 2.97,
+                "yield_pct": 2.94,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 43.62
               },
@@ -3489,13 +3512,13 @@
                 "sector": "Communication Services",
                 "industry": "Telecom Services",
                 "per": 15.2,
-                "forward_per": 1228.1,
+                "forward_per": 1226.8,
                 "pbr": 2.11,
                 "psr": 1.7,
-                "market_cap_oku": 105404,
-                "price_yen": 2862,
-                "target_price_yen": 3087,
-                "target_upside_pct": 7.9,
+                "market_cap_oku": 105293,
+                "price_yen": 2858,
+                "target_price_yen": 3175,
+                "target_upside_pct": 11.1,
                 "revenue_growth_pct": 5.8,
                 "earnings_growth_pct": -8.3,
                 "profit_margin_pct": 11.44,
@@ -3554,7 +3577,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 9,
-                "yield_pct": 3.6,
+                "yield_pct": 3.56,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 74.87
               },
@@ -3567,14 +3590,14 @@
               "valuation": {
                 "sector": "Communication Services",
                 "industry": "Telecom Services",
-                "per": 21.0,
-                "forward_per": 21.1,
-                "pbr": 3.76,
+                "per": 21.2,
+                "forward_per": 21.2,
+                "pbr": 3.78,
                 "psr": 1.58,
-                "market_cap_oku": 117207,
-                "price_yen": 245,
-                "target_price_yen": 275,
-                "target_upside_pct": 12.2,
+                "market_cap_oku": 117782,
+                "price_yen": 246,
+                "target_price_yen": 277,
+                "target_upside_pct": 12.6,
                 "revenue_growth_pct": 13.9,
                 "earnings_growth_pct": 6.0,
                 "profit_margin_pct": 7.62,
@@ -3586,7 +3609,7 @@
                 "source": "minkabu",
                 "kind": "PayPayマネーライト",
                 "month": "3",
-                "yield_pct": "---、配当利回りは3.60",
+                "yield_pct": "---、配当利回りは3.58",
                 "min_shares": 100,
                 "programs": [
                   {
@@ -3618,9 +3641,9 @@
       },
       {
         "date": "2026-10-29",
-        "pnl": -10600,
+        "pnl": 0,
         "new_buy_count": 2,
-        "sellback_count": 1,
+        "sellback_count": 0,
         "new_buy": [
           {
             "code": "8584",
@@ -3650,7 +3673,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 200,
-                "yield_pct": 5.91,
+                "yield_pct": 5.96,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 65.44
               },
@@ -3664,13 +3687,13 @@
                 "sector": "Financial Services",
                 "industry": "Credit Services",
                 "per": 11.0,
-                "forward_per": 6.5,
+                "forward_per": 6.6,
                 "pbr": 0.49,
-                "psr": 0.77,
-                "market_cap_oku": 1503,
-                "price_yen": 3355,
+                "psr": 0.78,
+                "market_cap_oku": 1509,
+                "price_yen": 3370,
                 "target_price_yen": 3400,
-                "target_upside_pct": 1.3,
+                "target_upside_pct": 0.9,
                 "revenue_growth_pct": 0.2,
                 "earnings_growth_pct": -27.7,
                 "profit_margin_pct": 7.43,
@@ -3709,7 +3732,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 88,
-                "yield_pct": 2.56,
+                "yield_pct": 2.67,
                 "ex_date": "2026-09-29",
                 "payout_ratio_pct": 33.02
               },
@@ -3722,14 +3745,14 @@
               "valuation": {
                 "sector": "Communication Services",
                 "industry": "Telecom Services",
-                "per": 15.3,
-                "forward_per": 21.4,
-                "pbr": 2.05,
-                "psr": 0.95,
-                "market_cap_oku": 2965,
-                "price_yen": 3286,
-                "target_price_yen": 4707,
-                "target_upside_pct": 43.2,
+                "per": 15.5,
+                "forward_per": 21.8,
+                "pbr": 2.09,
+                "psr": 0.96,
+                "market_cap_oku": 3011,
+                "price_yen": 3337,
+                "target_price_yen": 4600,
+                "target_upside_pct": 37.8,
                 "revenue_growth_pct": 15.8,
                 "earnings_growth_pct": 1.32,
                 "profit_margin_pct": 6.75,
@@ -3760,21 +3783,13 @@
             }
           }
         ],
-        "sellback": [
-          {
-            "code": "7282",
-            "name": "豊田合成",
-            "mark": "返売",
-            "close": 950,
-            "pnl": -10600
-          }
-        ]
+        "sellback": []
       },
       {
         "date": "2026-10-28",
-        "pnl": 2200,
+        "pnl": 0,
         "new_buy_count": 1,
-        "sellback_count": 1,
+        "sellback_count": 0,
         "new_buy": [
           {
             "code": "6849",
@@ -3805,7 +3820,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 32,
-                "yield_pct": 2.17,
+                "yield_pct": 2.23,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 43.48
               },
@@ -3817,14 +3832,14 @@
               "valuation": {
                 "sector": "Healthcare",
                 "industry": "Medical Devices",
-                "per": 19.5,
-                "forward_per": 13.1,
-                "pbr": 1.27,
-                "psr": 1.0,
-                "market_cap_oku": 2310,
-                "price_yen": 1435,
-                "target_price_yen": 1692,
-                "target_upside_pct": 17.9,
+                "per": 20.2,
+                "forward_per": 13.5,
+                "pbr": 1.32,
+                "psr": 1.04,
+                "market_cap_oku": 2395,
+                "price_yen": 1488,
+                "target_price_yen": 1655,
+                "target_upside_pct": 11.2,
                 "revenue_growth_pct": -3.7,
                 "earnings_growth_pct": -36.5,
                 "profit_margin_pct": 5.19,
@@ -3835,21 +3850,13 @@
             }
           }
         ],
-        "sellback": [
-          {
-            "code": "5076",
-            "name": "インフロニア・ホールディングス",
-            "mark": "返売",
-            "close": 2301,
-            "pnl": 2200
-          }
-        ]
+        "sellback": []
       },
       {
         "date": "2026-10-27",
-        "pnl": 50100,
-        "new_buy_count": 6,
-        "sellback_count": 3,
+        "pnl": 0,
+        "new_buy_count": 7,
+        "sellback_count": 0,
         "new_buy": [
           {
             "code": "5802",
@@ -3879,7 +3886,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 45,
-                "yield_pct": 3.0,
+                "yield_pct": 3.16,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 1.3
               },
@@ -3892,14 +3899,14 @@
               "valuation": {
                 "sector": "Consumer Cyclical",
                 "industry": "Auto Parts",
-                "per": 14.3,
+                "per": 14.2,
                 "forward_per": 6.4,
                 "pbr": 1.54,
                 "psr": 0.81,
-                "market_cap_oku": 44402,
-                "price_yen": 1423,
-                "target_price_yen": 3044,
-                "target_upside_pct": 113.9,
+                "market_cap_oku": 44370,
+                "price_yen": 1422,
+                "target_price_yen": 2631,
+                "target_upside_pct": 85.0,
                 "revenue_growth_pct": 17.1,
                 "earnings_growth_pct": 48.0,
                 "profit_margin_pct": 7.83,
@@ -3935,7 +3942,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 88,
-                "yield_pct": 3.15,
+                "yield_pct": 3.26,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 33.87
               },
@@ -3948,14 +3955,14 @@
               "valuation": {
                 "sector": "Consumer Cyclical",
                 "industry": "Auto Parts",
-                "per": 12.5,
-                "forward_per": 14.2,
-                "pbr": 1.17,
-                "psr": 0.63,
-                "market_cap_oku": 5476,
-                "price_yen": 2702,
+                "per": 12.9,
+                "forward_per": 14.6,
+                "pbr": 1.2,
+                "psr": 0.65,
+                "market_cap_oku": 5631,
+                "price_yen": 2778,
                 "target_price_yen": 4420,
-                "target_upside_pct": 63.6,
+                "target_upside_pct": 59.1,
                 "revenue_growth_pct": 15.8,
                 "earnings_growth_pct": 1.84,
                 "profit_margin_pct": 5.06,
@@ -3991,7 +3998,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 56,
-                "yield_pct": 1.95,
+                "yield_pct": 2.03,
                 "ex_date": "2027-02-25",
                 "payout_ratio_pct": 12.27
               },
@@ -4003,14 +4010,14 @@
               "valuation": {
                 "sector": "Technology",
                 "industry": "Semiconductor Equipment & Materials",
-                "per": 19.9,
-                "forward_per": 20.0,
-                "pbr": 3.26,
-                "psr": 3.34,
-                "market_cap_oku": 4775,
-                "price_yen": 2753,
-                "target_price_yen": 6475,
-                "target_upside_pct": 135.2,
+                "per": 20.3,
+                "forward_per": 20.5,
+                "pbr": 3.33,
+                "psr": 3.41,
+                "market_cap_oku": 4878,
+                "price_yen": 2812,
+                "target_price_yen": 6300,
+                "target_upside_pct": 124.0,
                 "revenue_growth_pct": 30.7,
                 "earnings_growth_pct": 36.5,
                 "profit_margin_pct": 16.8,
@@ -4060,7 +4067,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 47,
-                "yield_pct": 1.55,
+                "yield_pct": 1.61,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 33.86
               },
@@ -4073,14 +4080,14 @@
               "valuation": {
                 "sector": "Technology",
                 "industry": "Consumer Electronics",
-                "per": 21.0,
-                "forward_per": 17.2,
-                "pbr": 1.27,
-                "psr": 0.82,
-                "market_cap_oku": 68010,
-                "price_yen": 2912,
-                "target_price_yen": 4986,
-                "target_upside_pct": 71.2,
+                "per": 20.9,
+                "forward_per": 17.1,
+                "pbr": 1.26,
+                "psr": 0.81,
+                "market_cap_oku": 67613,
+                "price_yen": 2896,
+                "target_price_yen": 5065,
+                "target_upside_pct": 74.9,
                 "revenue_growth_pct": 7.8,
                 "earnings_growth_pct": 99.8,
                 "profit_margin_pct": 3.89,
@@ -4089,46 +4096,23 @@
               },
               "shareholder_benefit": "なし"
             }
+          },
+          {
+            "code": "7282",
+            "name": "豊田合成",
+            "mark": "新買",
+            "close": 1004
           }
         ],
-        "sellback": [
-          {
-            "code": "1719",
-            "name": "安藤ハザマ",
-            "mark": "返売",
-            "close": 1789,
-            "pnl": 7300
-          },
-          {
-            "code": "2782",
-            "name": "セリア",
-            "mark": "返売",
-            "close": 4395,
-            "pnl": 31000
-          },
-          {
-            "code": "8194",
-            "name": "ライフコーポレーション",
-            "mark": "返売",
-            "close": 2472,
-            "pnl": 11800
-          }
-        ]
+        "sellback": []
       },
       {
         "date": "2026-10-26",
-        "pnl": -35300,
+        "pnl": -33400,
         "new_buy_count": 0,
-        "sellback_count": 3,
+        "sellback_count": 2,
         "new_buy": [],
         "sellback": [
-          {
-            "code": "1419",
-            "name": "タマホーム",
-            "mark": "返売",
-            "close": 2846,
-            "pnl": -1900
-          },
           {
             "code": "6963",
             "name": "ローム",
@@ -4147,9 +4131,9 @@
       },
       {
         "date": "2026-10-23",
-        "pnl": -31500,
+        "pnl": -49700,
         "new_buy_count": 1,
-        "sellback_count": 3,
+        "sellback_count": 2,
         "new_buy": [
           {
             "code": "2379",
@@ -4179,7 +4163,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 96,
-                "yield_pct": 6.4,
+                "yield_pct": 6.48,
                 "ex_date": "2027-02-25",
                 "payout_ratio_pct": 3.03
               },
@@ -4191,14 +4175,14 @@
               "valuation": {
                 "sector": "Communication Services",
                 "industry": "Internet Content & Information",
-                "per": 46.7,
-                "forward_per": 7.4,
-                "pbr": 2.3,
-                "psr": 1.5,
-                "market_cap_oku": 775,
-                "price_yen": 1482,
-                "target_price_yen": 1400,
-                "target_upside_pct": -5.5,
+                "per": 47.5,
+                "forward_per": 7.6,
+                "pbr": 2.34,
+                "psr": 1.53,
+                "market_cap_oku": 789,
+                "price_yen": 1508,
+                "target_price_yen": 1250,
+                "target_upside_pct": -17.1,
                 "revenue_growth_pct": -9.4,
                 "profit_margin_pct": 3.23,
                 "roe_pct": 4.66,
@@ -4209,7 +4193,7 @@
                 "source": "minkabu",
                 "kind": "オリジナルQUOカード",
                 "month": "2",
-                "yield_pct": "0.66",
+                "yield_pct": "0.67",
                 "min_shares": 100,
                 "programs": [
                   {
@@ -4236,13 +4220,6 @@
         ],
         "sellback": [
           {
-            "code": "3107",
-            "name": "ダイワボウホールディングス",
-            "mark": "返売",
-            "close": 3743,
-            "pnl": 18200
-          },
-          {
             "code": "5802",
             "name": "住友電気工業",
             "mark": "返売",
@@ -4260,18 +4237,11 @@
       },
       {
         "date": "2026-10-22",
-        "pnl": -73100,
+        "pnl": -72600,
         "new_buy_count": 0,
-        "sellback_count": 4,
+        "sellback_count": 3,
         "new_buy": [],
         "sellback": [
-          {
-            "code": "1662",
-            "name": "石油資源開発",
-            "mark": "返売",
-            "close": 1715,
-            "pnl": -500
-          },
           {
             "code": "3436",
             "name": "ＳＵＭＣＯ",
@@ -4329,7 +4299,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 20,
-                "yield_pct": 89.0,
+                "yield_pct": 95.0,
                 "ex_date": "2026-12-29",
                 "payout_ratio_pct": 2.14
               },
@@ -4342,13 +4312,13 @@
               "valuation": {
                 "sector": "Technology",
                 "industry": "Semiconductor Equipment & Materials",
-                "forward_per": 42.6,
-                "pbr": 1.3,
-                "psr": 1.67,
-                "market_cap_oku": 7329,
-                "price_yen": 2096,
+                "forward_per": 43.5,
+                "pbr": 1.32,
+                "psr": 1.71,
+                "market_cap_oku": 7491,
+                "price_yen": 2142,
                 "target_price_yen": 3321,
-                "target_upside_pct": 58.4,
+                "target_upside_pct": 55.0,
                 "revenue_growth_pct": 18.6,
                 "profit_margin_pct": -4.15,
                 "roe_pct": -2.78,
@@ -4383,7 +4353,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 45,
-                "yield_pct": 3.0,
+                "yield_pct": 3.16,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 1.3
               },
@@ -4400,10 +4370,10 @@
                 "forward_per": 6.4,
                 "pbr": 1.54,
                 "psr": 0.81,
-                "market_cap_oku": 44402,
-                "price_yen": 1423,
-                "target_price_yen": 3044,
-                "target_upside_pct": 113.9,
+                "market_cap_oku": 44386,
+                "price_yen": 1422,
+                "target_price_yen": 2631,
+                "target_upside_pct": 85.0,
                 "revenue_growth_pct": 17.1,
                 "earnings_growth_pct": 48.0,
                 "profit_margin_pct": 7.83,
@@ -4445,7 +4415,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 50,
-                "yield_pct": 1.62,
+                "yield_pct": 1.71,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 2.22
               },
@@ -4457,13 +4427,13 @@
               "valuation": {
                 "sector": "Technology",
                 "industry": "Semiconductors",
-                "forward_per": 33.7,
-                "pbr": 1.48,
-                "psr": 2.19,
-                "market_cap_oku": 11300,
-                "price_yen": 2927,
+                "forward_per": 34.7,
+                "pbr": 1.53,
+                "psr": 2.26,
+                "market_cap_oku": 11652,
+                "price_yen": 3018,
                 "target_price_yen": 5177,
-                "target_upside_pct": 76.9,
+                "target_upside_pct": 71.5,
                 "revenue_growth_pct": 12.3,
                 "earnings_growth_pct": -10.7,
                 "profit_margin_pct": -29.66,
@@ -4478,9 +4448,9 @@
       },
       {
         "date": "2026-10-20",
-        "pnl": -2300,
+        "pnl": 0,
         "new_buy_count": 2,
-        "sellback_count": 2,
+        "sellback_count": 0,
         "new_buy": [
           {
             "code": "7599",
@@ -4510,7 +4480,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 36,
-                "yield_pct": 3.99,
+                "yield_pct": 4.06,
                 "ex_date": "2027-02-25",
                 "payout_ratio_pct": 29.29
               },
@@ -4524,14 +4494,14 @@
               "valuation": {
                 "sector": "Consumer Cyclical",
                 "industry": "Auto & Truck Dealerships",
-                "per": 7.4,
-                "forward_per": 5.9,
-                "pbr": 0.96,
+                "per": 7.6,
+                "forward_per": 6.0,
+                "pbr": 0.98,
                 "psr": 0.15,
-                "market_cap_oku": 884,
-                "price_yen": 880,
+                "market_cap_oku": 904,
+                "price_yen": 900,
                 "target_price_yen": 1225,
-                "target_upside_pct": 39.2,
+                "target_upside_pct": 36.1,
                 "revenue_growth_pct": 17.8,
                 "earnings_growth_pct": -12.4,
                 "profit_margin_pct": 1.97,
@@ -4543,7 +4513,7 @@
                 "source": "minkabu",
                 "kind": "デジタルギフト",
                 "month": "2",
-                "yield_pct": "---、配当利回りは3.57",
+                "yield_pct": "---、配当利回りは3.49",
                 "min_shares": 100,
                 "programs": [
                   {
@@ -4613,14 +4583,14 @@
               "valuation": {
                 "sector": "Healthcare",
                 "industry": "Medical Devices",
-                "per": 23.3,
-                "forward_per": 15.6,
-                "pbr": 2.76,
-                "psr": 1.95,
-                "market_cap_oku": 20832,
-                "price_yen": 1960,
-                "target_price_yen": 2102,
-                "target_upside_pct": 7.2,
+                "per": 23.8,
+                "forward_per": 15.9,
+                "pbr": 2.82,
+                "psr": 2.0,
+                "market_cap_oku": 21294,
+                "price_yen": 2004,
+                "target_price_yen": 2002,
+                "target_upside_pct": -0.1,
                 "revenue_growth_pct": 8.6,
                 "earnings_growth_pct": 71.7,
                 "profit_margin_pct": 8.55,
@@ -4631,22 +4601,7 @@
             }
           }
         ],
-        "sellback": [
-          {
-            "code": "1925",
-            "name": "大和ハウス工業",
-            "mark": "返売",
-            "close": 2280,
-            "pnl": 12200
-          },
-          {
-            "code": "2379",
-            "name": "ディップ",
-            "mark": "返売",
-            "close": 1521,
-            "pnl": -14500
-          }
-        ]
+        "sellback": []
       },
       {
         "date": "2026-10-19",
@@ -4682,7 +4637,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 90,
-                "yield_pct": 2.78,
+                "yield_pct": 3.25,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 23.08
               },
@@ -4695,14 +4650,14 @@
               "valuation": {
                 "sector": "Industrials",
                 "industry": "Conglomerates",
-                "per": 9.5,
-                "forward_per": 12.8,
-                "pbr": 1.61,
-                "psr": 0.56,
-                "market_cap_oku": 6351,
-                "price_yen": 2771,
+                "per": 9.8,
+                "forward_per": 13.2,
+                "pbr": 1.66,
+                "psr": 0.58,
+                "market_cap_oku": 6569,
+                "price_yen": 2866,
                 "target_price_yen": 2557,
-                "target_upside_pct": -7.7,
+                "target_upside_pct": -10.8,
                 "revenue_growth_pct": 6.2,
                 "profit_margin_pct": -2.36,
                 "roe_pct": -6.56,
@@ -4713,7 +4668,7 @@
                 "source": "minkabu",
                 "kind": "カタログギフト",
                 "month": "3",
-                "yield_pct": "0.46",
+                "yield_pct": "0.54",
                 "min_shares": 100,
                 "programs": [
                   {
@@ -4775,7 +4730,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 40,
-                "yield_pct": 2.56,
+                "yield_pct": 2.66,
                 "ex_date": "2026-12-29",
                 "payout_ratio_pct": 36.63
               },
@@ -4787,14 +4742,14 @@
               "valuation": {
                 "sector": "Basic Materials",
                 "industry": "Specialty Chemicals",
-                "per": 15.9,
-                "forward_per": 17.2,
-                "pbr": 0.97,
+                "per": 16.0,
+                "forward_per": 17.3,
+                "pbr": 0.98,
                 "psr": 0.85,
-                "market_cap_oku": 3039,
-                "price_yen": 1502,
-                "target_price_yen": 2425,
-                "target_upside_pct": 61.5,
+                "market_cap_oku": 3063,
+                "price_yen": 1514,
+                "target_price_yen": 2400,
+                "target_upside_pct": 58.5,
                 "revenue_growth_pct": 26.1,
                 "earnings_growth_pct": 20.5,
                 "profit_margin_pct": 5.62,
@@ -4806,7 +4761,7 @@
                 "source": "minkabu",
                 "kind": "カタログギフト",
                 "month": "12",
-                "yield_pct": "---、配当利回りは2.66",
+                "yield_pct": "---、配当利回りは2.64",
                 "min_shares": 100,
                 "programs": [
                   {
@@ -4861,7 +4816,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 60,
-                "yield_pct": 2.03,
+                "yield_pct": 2.09,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 18.19
               },
@@ -4873,14 +4828,14 @@
               "valuation": {
                 "sector": "Technology",
                 "industry": "Electronic Components",
-                "per": 9.5,
-                "forward_per": 13.4,
-                "pbr": 1.24,
-                "psr": 0.65,
-                "market_cap_oku": 11516,
-                "price_yen": 2868,
+                "per": 9.9,
+                "forward_per": 13.9,
+                "pbr": 1.29,
+                "psr": 0.67,
+                "market_cap_oku": 11966,
+                "price_yen": 2980,
                 "target_price_yen": 4605,
-                "target_upside_pct": 60.6,
+                "target_upside_pct": 54.5,
                 "revenue_growth_pct": 12.8,
                 "earnings_growth_pct": 67.9,
                 "profit_margin_pct": 6.83,
@@ -4919,7 +4874,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 47,
-                "yield_pct": 1.55,
+                "yield_pct": 1.61,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 33.86
               },
@@ -4932,14 +4887,14 @@
               "valuation": {
                 "sector": "Technology",
                 "industry": "Consumer Electronics",
-                "per": 21.0,
-                "forward_per": 17.2,
-                "pbr": 1.27,
-                "psr": 0.82,
-                "market_cap_oku": 68010,
-                "price_yen": 2912,
-                "target_price_yen": 4986,
-                "target_upside_pct": 71.2,
+                "per": 20.8,
+                "forward_per": 17.1,
+                "pbr": 1.26,
+                "psr": 0.81,
+                "market_cap_oku": 67566,
+                "price_yen": 2894,
+                "target_price_yen": 5065,
+                "target_upside_pct": 75.0,
                 "revenue_growth_pct": 7.8,
                 "earnings_growth_pct": 99.8,
                 "profit_margin_pct": 3.89,
@@ -4977,7 +4932,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 44,
-                "yield_pct": 1.7,
+                "yield_pct": 1.74,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 20.66
               },
@@ -4990,14 +4945,14 @@
               "valuation": {
                 "sector": "Industrials",
                 "industry": "Conglomerates",
-                "per": 12.0,
-                "forward_per": 12.9,
-                "pbr": 0.86,
-                "psr": 0.7,
-                "market_cap_oku": 10681,
-                "price_yen": 2532,
+                "per": 12.3,
+                "forward_per": 13.2,
+                "pbr": 0.88,
+                "psr": 0.71,
+                "market_cap_oku": 10960,
+                "price_yen": 2598,
                 "target_price_yen": 3040,
-                "target_upside_pct": 20.1,
+                "target_upside_pct": 17.0,
                 "revenue_growth_pct": 4.6,
                 "earnings_growth_pct": 64.9,
                 "profit_margin_pct": 5.92,
@@ -5021,442 +4976,33 @@
       {
         "date": "2026-10-15",
         "pnl": 0,
-        "new_buy_count": 4,
+        "new_buy_count": 0,
         "sellback_count": 0,
-        "new_buy": [
-          {
-            "code": "1419",
-            "name": "タマホーム",
-            "mark": "新買",
-            "close": 2865,
-            "quality": {
-              "code": "1419",
-              "stars": 3,
-              "background": "国内の住宅着工戸数の伸び悩みや建築資材価格の高止まり、長期金利の上昇懸念などを背景に、戸建て住宅セクター全体への警戒感が重荷となっています。個別での新たな悪材料発表はないものの、セクター全般の軟調な地合いに押される形で下値を模索する展開が続いています。",
-              "risk_factors": [
-                "建築資材価格の高止まりおよび労務費上昇による採算性悪化の長期化",
-                "国内長期金利上昇に伴う住宅ローン金利上昇と注文住宅需要の減退",
-                "業績低迷に伴う将来的な減配リスク（配当維持方針の後退）"
-              ],
-              "confidence": "medium",
-              "sources": [
-                "https://www.tamahome.jp/ir/"
-              ],
-              "material_analysis": "目立った個別ニュースはなく材料難。資材高と住宅需要鈍化の懸念がくすぶる一方、高配当利回りが下値を支える構図です。",
-              "fundamental_summary": "足元の売上高成長率は前年同期比マイナス圏にあり、利益率も0.37%と資材価格高騰の影響を受けて収益性の圧迫が続いています。PERは一時的な利益水準の低下により100倍を超えて割高に見えますが、PBRは3.55倍程度で推移しています。最大の強みは4.6%を超える高い配当利回りであり、株主優待（QUOカード）も含めたインカムゲイン需要が強力な下値支持要因となります。次回決算発表は7月上旬予定であり、当面の決算イベント通過リスクは低めです。",
-              "technical_view": "節目の2,800円を割り込み、心理的節目となる2,700円から2,750円水準の過去の安値支持帯に向けた調整局面となっています。上値は直近の下落起点となった2,900円近辺および各移動平均線が戻り売りの抵抗帯として意識されます。",
-              "watch_points": [
-                "4.6%超の配当利回りを意識したインカム狙いの買いによる2,750円近辺での下げ止まり確認",
-                "月次の受注速報における前年比回復の兆し"
-              ],
-              "valuation_view": "fair",
-              "dividend": {
-                "annual_yen": 130,
-                "yield_pct": 6.53,
-                "ex_date": "2027-05-28",
-                "payout_ratio_pct": 5.05
-              },
-              "earnings": {
-                "announcement_date": "2025-07-09",
-                "announcement_date_end": "2025-07-14",
-                "fiscal_year_end": "2027-05-31",
-                "fiscal_month": 5,
-                "is_estimate": true
-              },
-              "valuation": {
-                "sector": "Consumer Cyclical",
-                "industry": "Residential Construction",
-                "per": 80.6,
-                "pbr": 2.55,
-                "psr": 0.29,
-                "market_cap_oku": 578,
-                "price_yen": 1995,
-                "target_price_yen": 2600,
-                "target_upside_pct": 30.3,
-                "revenue_growth_pct": -5.1,
-                "profit_margin_pct": 0.37,
-                "roe_pct": 3.01,
-                "debt_to_equity": 140.3
-              },
-              "shareholder_benefit": "オリジナルQUOカード 金券。100株以上。権利確定11月。",
-              "shareholder_benefit_detail": {
-                "source": "minkabu",
-                "min_shares": 100,
-                "kind": "オリジナルQUOカード 金券",
-                "month": "11",
-                "programs": [
-                  {
-                    "title": "オリジナルQUOカード",
-                    "tiers": [
-                      {
-                        "shares": "100株以上",
-                        "content": "【3年未満保有株主】 2,000円相当 【3年以上保有株主】 4,000円相当",
-                        "note": "■継続保有期間について 株式取得日を始期とさせていただきます。株主名簿に記載されている株主番号が変更されると、保有期間が中断されてしまいますのでご注意ください。 ■贈呈時期 1月下旬頃"
-                      }
-                    ]
-                  }
-                ],
-                "summary": "オリジナルQUOカード 金券。100株以上。権利確定11月。",
-                "text": "オリジナルQUOカード 金券。100株以上。権利確定11月\n・100株以上: 【3年未満保有株主】 2,000円相当 【3年以上保有株主】 4,000円相当（■継続保有期間について 株式取得日を始期とさせていただきます。株主名簿に記載されている株主番号が変更されると、保有期間が中断されてしまいますのでご注意ください。 ■贈呈時期 1月下旬頃）"
-              }
-            }
-          },
-          {
-            "code": "2379",
-            "name": "ディップ",
-            "mark": "新買",
-            "close": 1666,
-            "quality": {
-              "code": "2379",
-              "stars": 4,
-              "background": "直近で固有の突発的悪材料は出ていないものの、求人広告・人材セクター全般の採用需要動向への警戒感や中小型株の地合い悪化に押され下落基調が続いています。業績の急激な悪化というよりは需給面での売りが先行した結果であり、短期的には行き過ぎた下値模索の展開となっています。",
-              "risk_factors": [
-                "人材採用市場全体の鈍化に伴う売上回復の遅れ",
-                "中小型グロース・サービス株への資金流出",
-                "高配当利回りを下支えする業績進捗の下振れ懸念"
-              ],
-              "confidence": "medium",
-              "sources": [
-                "https://kabutan.jp/stock/?code=2379"
-              ],
-              "material_analysis": "直近で開示された固有の悪材料は見当たらず、セクター全体の環境懸念や需給要因による連れ安と判断されます。",
-              "fundamental_summary": "予想PERは約8倍台と割安圏に位置しており、配当利回りも5%台半ばと極めて高水準で強力な下値支持要因となります。年2回のQUOカード株主優待も個人投資家の保有インセンティブとして機能しています。売上成長の一服感は見られるものの、本業の収益力や財務基盤は健全に保たれており、致命的な業績毀損は見られません。インカム面での妙味と指標面の割安感から、下値リスクは限定的と考えられます。",
-              "technical_view": "節目となる1,650円前後の水準が心理的サポートとして機能しやすい位置にあり、反発時は1,750円付近の過去の保ち合い下限や主要移動平均線が戻り売りの抵抗帯として意識されます。",
-              "watch_points": [
-                "1,650円の節目での下げ止まりと反発の強さ",
-                "高配当利回りを背景としたインカム狙い・押し目買いの流入状況"
-              ],
-              "valuation_view": "cheap",
-              "dividend": {
-                "annual_yen": 96,
-                "yield_pct": 6.4,
-                "ex_date": "2027-02-25",
-                "payout_ratio_pct": 3.03
-              },
-              "earnings": {
-                "announcement_date": "2027-01-12",
-                "fiscal_year_end": "2027-02-28",
-                "fiscal_month": 2
-              },
-              "valuation": {
-                "sector": "Communication Services",
-                "industry": "Internet Content & Information",
-                "per": 46.7,
-                "forward_per": 7.4,
-                "pbr": 2.3,
-                "psr": 1.5,
-                "market_cap_oku": 775,
-                "price_yen": 1482,
-                "target_price_yen": 1400,
-                "target_upside_pct": -5.5,
-                "revenue_growth_pct": -9.4,
-                "profit_margin_pct": 3.23,
-                "roe_pct": 4.66,
-                "debt_to_equity": 2.8
-              },
-              "shareholder_benefit": "オリジナルQUOカード。100株以上。権利確定2月。",
-              "shareholder_benefit_detail": {
-                "source": "minkabu",
-                "kind": "オリジナルQUOカード",
-                "month": "2",
-                "yield_pct": "0.66",
-                "min_shares": 100,
-                "programs": [
-                  {
-                    "title": "オリジナルQUOカード",
-                    "tiers": [
-                      {
-                        "shares": "100株以上",
-                        "content": "500円相当（年間1,000円相当）",
-                        "note": "■贈呈時期 期末：定時株主総会終了後、期末配当金領収証と共に発送。 中間期：中間配当金領収証と共に発送。"
-                      },
-                      {
-                        "shares": "500株以上",
-                        "content": "1,000円相当（年間2,000円相当）",
-                        "note": ""
-                      }
-                    ]
-                  }
-                ],
-                "summary": "オリジナルQUOカード。100株以上。権利確定2月。",
-                "text": "オリジナルQUOカード。100株以上。権利確定2月\n・100株以上: 500円相当（年間1,000円相当）（■贈呈時期 期末：定時株主総会終了後、期末配当金領収証と共に発送。 中間期：中間配当金領収証と共に発送。）\n・500株以上: 1,000円相当（年間2,000円相当）"
-              }
-            }
-          },
-          {
-            "code": "2782",
-            "name": "セリア",
-            "mark": "新買",
-            "close": 4085
-          },
-          {
-            "code": "8194",
-            "name": "ライフコーポレーション",
-            "mark": "新買",
-            "close": 2354,
-            "quality": {
-              "code": "8194",
-              "stars": 4,
-              "background": "直近で企業固有の悪材料は出ておらず、内需・ディフェンシブセクター全般に対する利益確定売りや市場全体の地合い悪化による連れ安が主因と考えられます。人件費や物流コスト上昇への警戒感から一時的に売りが先行しているものの、過剰な売られすぎ水準まで押し込まれています。",
-              "risk_factors": [
-                "人件費や光熱費・物流コストのさらなる上昇による粗利率の悪化",
-                "消費者の節約志向の高まりに伴う客単価の下落圧力",
-                "内需株から主力大型株・景気敏感株への資金シフト継続"
-              ],
-              "confidence": "high",
-              "sources": [
-                "https://www.lifecorp.jp/ir/",
-                "https://minkabu.jp/stock/8194"
-              ],
-              "material_analysis": "目立った個別悪材料は確認されず、突発的な悪化懸念よりもセクター調整に伴う需給要因が色濃い状況です。",
-              "fundamental_summary": "食品スーパー国内最大手として、PB商品「スマイルライフ」等の強化により堅実な収益基盤と高いブランド力を誇ります。実績PERは11倍台、予想PERベースでは6倍前後と極めて割安な水準に放置されており、PBRも1.2倍台と下値抵抗力が期待できます。ROEは11.83%とセクター内でも良好な資本効率を維持しており、配当利回り約2.9%に加えて株主優待制度も下支え要因となります。次回決算（1Q）発表予想まで時間的な余裕があり、直近の決算跨ぎリスクが低い点も短期反発狙いには好条件です。",
-              "technical_view": "2,300円の心理的節目近辺まで下押しており、過去の保ち合い下限に接近してリバウンドが意識されやすい水準です。戻り局面では直前の揉み合い水準である2,450円から2,500円付近が目先の抵抗帯として意識されます。",
-              "watch_points": [
-                "2,300円の節目水準を割り込まずに下ヒゲ等で底打ちを確認できるか",
-                "既存店売上高の推移やPB商品比率の向上による採算維持状況"
-              ],
-              "valuation_view": "cheap",
-              "dividend": {
-                "annual_yen": 70,
-                "yield_pct": 2.55,
-                "ex_date": "2027-02-25",
-                "payout_ratio_pct": 32.53
-              },
-              "earnings": {
-                "announcement_date": "2025-07-07",
-                "announcement_date_end": "2025-07-11",
-                "fiscal_year_end": "2027-02-28",
-                "fiscal_month": 2,
-                "is_estimate": true
-              },
-              "valuation": {
-                "sector": "Consumer Defensive",
-                "industry": "Grocery Stores",
-                "per": 13.2,
-                "forward_per": 7.0,
-                "pbr": 1.48,
-                "psr": 0.27,
-                "market_cap_oku": 2384,
-                "price_yen": 2755,
-                "target_price_yen": 2825,
-                "target_upside_pct": 2.5,
-                "revenue_growth_pct": 1.3,
-                "earnings_growth_pct": -6.4,
-                "profit_margin_pct": 2.03,
-                "roe_pct": 11.83,
-                "debt_to_equity": 30.7
-              },
-              "shareholder_benefit": "自社商品券、PB商品。100株以上。権利確定2月。",
-              "shareholder_benefit_detail": {
-                "source": "minkabu",
-                "kind": "自社商品券、PB商品",
-                "month": "2",
-                "yield_pct": "---、配当利回りは2.54",
-                "min_shares": 100,
-                "programs": [
-                  {
-                    "title": "商品券、商品詰合せ、寄付※長期保有者向け",
-                    "tiers": [
-                      {
-                        "shares": "100株以上",
-                        "content": "【1年以上保有】 2,000円相当 【3年以上保有】 3,000円相当",
-                        "note": "◇以下より、いずれかを選択 1、ライフ商品券 2、ライフプライベートブランド商品詰合せセット 3、社会貢献活動団体へ寄付 ■継続保有期間について 基準日（毎年２月末日）の当社株主名簿に記載または記録されており、所定の年数以上継続して当社株式を保有（毎年２月末日、８月末日時点の当社株主名簿に同一の株主番号で所定の回数以上連続して記載または記録）されていることといたします。 1年以上継続保有：連続して3回以上 3年以上継続保有：連続して7回以上 ■贈呈時期 毎年8月上旬から順次"
-                      },
-                      {
-                        "shares": "500株以上",
-                        "content": "【1年以上保有】 3,000円相当 【3年以上保有】 4,000円相当",
-                        "note": ""
-                      },
-                      {
-                        "shares": "1,000株以上",
-                        "content": "【1年以上保有】 5,000円相当 【3年以上保有】 6,000円相当",
-                        "note": ""
-                      }
-                    ]
-                  }
-                ],
-                "summary": "自社商品券、PB商品。100株以上。権利確定2月。",
-                "text": "自社商品券、PB商品。100株以上。権利確定2月\n【商品券、商品詰合せ、寄付※長期保有者向け】\n・100株以上: 【1年以上保有】 2,000円相当 【3年以上保有】 3,000円相当（◇以下より、いずれかを選択 1、ライフ商品券 2、ライフプライベートブランド商品詰合せセット 3、社会貢献活動団体へ寄付 ■継続保有期間について 基準日（毎年２月末日）の当社株主名簿に記載または記録されており、所定の年数以上継続して当社株式を保有（毎年２月末日、８月末日時点の当社株主名簿に同一の株主番号で所定の回数以上連続して記載または記録）されていることといたします。 1年以上継続保有：連続して3回以上 3年以上継続保有：連続して7回以上 ■贈呈時期 毎年8月上旬から順次）\n・500株以上: 【1年以上保有】 3,000円相当 【3年以上保有】 4,000円相当\n・1,000株以上: 【1年以上保有】 5,000円相当 【3年以上保有】 6,000円相当"
-              }
-            }
-          }
-        ],
+        "new_buy": [],
         "sellback": []
       },
       {
         "date": "2026-10-14",
         "pnl": 0,
-        "new_buy_count": 2,
+        "new_buy_count": 0,
         "sellback_count": 0,
-        "new_buy": [
-          {
-            "code": "5076",
-            "name": "インフロニア・ホールディングス",
-            "mark": "新買",
-            "close": 2279
-          },
-          {
-            "code": "8088",
-            "name": "岩谷産業",
-            "mark": "新買",
-            "close": 1957,
-            "quality": {
-              "code": "8088",
-              "stars": 4,
-              "background": "直近で企業価値を損なうような個別悪材料は確認されておらず、全体相場の波乱やエネルギー関連セクターの利益確定売りに伴う連れ安が主因と考えられます。直近の上昇トレンドに対する自然な自律調整の範囲内であり、需給悪化による一時的な押し目を形成しています。",
-              "risk_factors": [
-                "原油・LPガスなど資源価格の急激な変動に伴う採算悪化リスク",
-                "全体地合いの悪化継続に伴う節目1,900円の下抜け",
-                "為替の急激な円安による原料輸入コストの上昇"
-              ],
-              "confidence": "medium",
-              "sources": [],
-              "material_analysis": "目立った個別ニュースはなく本業のLPガス・水素関連ビジネスの事業環境に悪化は見られません。悪材料不在の中での下落であり、需給主導の売りは織り込みが進みつつあります。",
-              "fundamental_summary": "産業ガスやLPガスで国内屈指のシェアを誇り、直近の売上成長率は13.1%、ROEも17.33%と収益性・資本効率ともに高水準を維持しています。PBRは0.95倍と解散価値である1倍を割り込んでおり、バリュエーション面での割安感が強く下値抵抗力があります。配当利回りは約2.38%で配当性向は約14.5%と余力があり、株主還元強化の余地も残されています。業績基盤は堅固であり、短期的な下落局面はファンダメンタルズから見て過剰売りの水準と言えます。",
-              "technical_view": "心理的節目となる2,000円を下回ったものの、1,900円〜1,950円近辺は過去の揉み合いで形成された下値支持帯として機能しやすい水準です。上値は節目である2,000円ラインおよび直近高値水準が戻り抵抗として意識されます。",
-              "watch_points": [
-                "1,950円前後のサポートラインでの下げ止まりと出来高の推移",
-                "節目となる2,000円の大台回復に向けた戻りの勢い"
-              ],
-              "valuation_view": "cheap",
-              "dividend": {
-                "annual_yen": 50,
-                "yield_pct": 2.62,
-                "ex_date": "2027-03-30",
-                "payout_ratio_pct": 15.05
-              },
-              "earnings": {
-                "announcement_date": "2027-02-10",
-                "fiscal_year_end": "2027-03-31",
-                "fiscal_month": 3,
-                "is_estimate": true
-              },
-              "valuation": {
-                "sector": "Industrials",
-                "industry": "Conglomerates",
-                "per": 5.6,
-                "forward_per": 2.7,
-                "pbr": 0.88,
-                "psr": 0.44,
-                "market_cap_oku": 4279,
-                "price_yen": 1857,
-                "target_price_yen": 2052,
-                "target_upside_pct": 10.5,
-                "revenue_growth_pct": 20.4,
-                "earnings_growth_pct": 6.8,
-                "profit_margin_pct": 7.75,
-                "roe_pct": 16.91,
-                "debt_to_equity": 41.3
-              },
-              "shareholder_benefit": "なし"
-            }
-          }
-        ],
+        "new_buy": [],
         "sellback": []
       },
       {
         "date": "2026-10-13",
         "pnl": 0,
-        "new_buy_count": 3,
+        "new_buy_count": 0,
         "sellback_count": 0,
-        "new_buy": [
-          {
-            "code": "1662",
-            "name": "石油資源開発",
-            "mark": "新買",
-            "close": 1720
-          },
-          {
-            "code": "3107",
-            "name": "ダイワボウホールディングス",
-            "mark": "新買",
-            "close": 3561
-          },
-          {
-            "code": "8174",
-            "name": "日本瓦斯",
-            "mark": "新買",
-            "close": 914
-          }
-        ],
+        "new_buy": [],
         "sellback": []
       },
       {
         "date": "2026-10-09",
         "pnl": 0,
-        "new_buy_count": 3,
+        "new_buy_count": 0,
         "sellback_count": 0,
-        "new_buy": [
-          {
-            "code": "1719",
-            "name": "安藤ハザマ",
-            "mark": "新買",
-            "close": 1716,
-            "quality": {
-              "code": "1719",
-              "stars": 4,
-              "background": "直近において企業価値を損なうような個別の悪材料や下方修正などは確認されていません。今回の調整は全体相場の急変や建設セクター全般に対する利益確定売り、地合いの連れ安が主因と考えられます。本業の業績に構造的な問題がない中で売りが先行し、短期的にテクニカル上の過剰な売られ過ぎ水準に到達しています。",
-              "risk_factors": [
-                "資材価格高騰や人件費上昇に伴う建設工事採算の悪化リスク",
-                "株式市場全般の急落によるセクター連れ安の長期化",
-                "金利上昇局面に伴う建設関連銘柄への手控えムード"
-              ],
-              "confidence": "high",
-              "sources": [],
-              "material_analysis": "直近の個別材料は皆無であり、悪材料の出現による下落ではありません。増収増益の業績トレンドは継続しており、過剰売りの局面と判断されます。",
-              "fundamental_summary": "売上成長率12.4%・利益成長率34.8%と足元の業績は極めて堅調で、ROE15.94%と高い資本効率を実現しています。予想配当利回りは4.9%（年間84円）と高水準で、配当性向も42.18%と健全であり、株価下値でのインカム狙いの買い支えが強力に期待できます。PBR1.25倍とバリュエーションに過熱感はなく、アナリスト目標株価1,865円に対しても十分な割安感が残されています。次回決算発表までも期間があり、決算跨ぎのリスクを気にせず短期的な押し目反発を狙える良質なファンダメンタルズです。",
-              "technical_view": "終値1,715円周辺は過去の揉み合いや下値ブレイクを支えた心理的節目（1,700円ライン）の直上に位置し、強固なサポートとして機能しやすい水準です。上値の目途としては1,800円前後の節目や過去の戻り高値付近が主要な抵抗帯となります。",
-              "watch_points": [
-                "1,700円の節目ラインを割り込まずに下値を固められるか",
-                "全体相場の下げ止まりと建設セクターへの資金回帰",
-                "配当利回り4.9%に着目した買い支えが入るか"
-              ],
-              "valuation_view": "cheap",
-              "dividend": {
-                "annual_yen": 84,
-                "yield_pct": 4.79,
-                "ex_date": "2027-03-30",
-                "payout_ratio_pct": 35.45
-              },
-              "earnings": {
-                "announcement_date": "2027-02-12",
-                "fiscal_year_end": "2027-03-31",
-                "fiscal_month": 3,
-                "is_estimate": true
-              },
-              "valuation": {
-                "sector": "Industrials",
-                "industry": "Engineering & Construction",
-                "per": 7.6,
-                "forward_per": 18.3,
-                "pbr": 1.25,
-                "psr": 0.59,
-                "market_cap_oku": 2757,
-                "price_yen": 1756,
-                "target_price_yen": 1865,
-                "target_upside_pct": 6.2,
-                "revenue_growth_pct": 14.4,
-                "earnings_growth_pct": 1.18,
-                "profit_margin_pct": 7.78,
-                "roe_pct": 17.91,
-                "debt_to_equity": 13.1
-              },
-              "shareholder_benefit": "なし"
-            }
-          },
-          {
-            "code": "1925",
-            "name": "大和ハウス工業",
-            "mark": "新買",
-            "close": 2158
-          },
-          {
-            "code": "7282",
-            "name": "豊田合成",
-            "mark": "新買",
-            "close": 1056
-          }
-        ],
+        "new_buy": [],
         "sellback": []
       },
       {
@@ -5586,17 +5132,100 @@
         "sellback_count": 0,
         "new_buy": [],
         "sellback": []
-      },
-      {
-        "date": "2026-09-11",
-        "pnl": 0,
-        "new_buy_count": 0,
-        "sellback_count": 0,
-        "new_buy": [],
-        "sellback": []
       }
     ],
     "buy_days": [
+      {
+        "date": "2026-12-14",
+        "pnl": 0,
+        "new_buy_count": 1,
+        "sellback_count": 0,
+        "new_buy": [
+          {
+            "code": "1928",
+            "name": "積水ハウス",
+            "mark": "新買",
+            "close": 3323,
+            "quality": {
+              "code": "1928",
+              "stars": 4,
+              "background": "一過性の要因による下落である。2027年1月期第3四半期累計の連結営業利益が大幅増益となるなど本業の業績は極めて好調に推移しているものの、市場が期待していた通期業績予想の上方修正が見送られたことで、短期的な出尽くし感から利益確定売りに押されている。通期計画の達成に向けた進捗は盤石であり、業績の根幹を損なう悪材料ではないため、好決算通過に伴う一時的な押し目形成と判断される。",
+              "risk_factors": [
+                "米欧など海外住宅市場における金利高止まりに伴う販売鈍化リスク",
+                "国内における建築資材価格・労務費の上昇による利益率の圧迫懸念",
+                "通期業績上方修正の見送りによる短期的な資金流入の一服"
+              ],
+              "confidence": "high",
+              "sources": [
+                "https://www.release.tdnet.info/inbs/140120261209594056.pdf",
+                "https://www.release.tdnet.info/inbs/140120261209594102.pdf"
+              ],
+              "drop_pattern": "one_off",
+              "drop_strength": "strong",
+              "material_analysis": "第3四半期累計で営業益が大幅増と好決算を開示した一方、通期計画据え置きが短期的な利確売りを誘引した。代表取締役の異動も開示されたが、本業の収益基盤や財務健全性は損なわれていない。",
+              "fundamental_summary": "予想PER8.8倍、PBR0.98倍と解散価値をわずかに下回る割安なバリュエーション水準にある。配当利回りは4.51%（年間146円）とインカムゲインの魅力が極めて高く、配当性向も約37.7%と株主還元の余力は十分である。ROEは12.03%と資本効率が高く、住宅・不動産業界大手の強固な財務体質と高収益性を両立している。次回本決算発表（2027年3月予定）まで業績進捗の良さを背景にした底堅い推移が期待できる。",
+              "technical_view": "株価は3,300円台前半に位置しており、PBR1倍水準の節目となる3,300円台近辺が強固な下値サポート帯として意識される。反発局面では直近の心理的節目となる3,500円やアナリスト目標株価水準である3,700円処が上値抵抗線となる。",
+              "watch_points": [
+                "第4四半期の進捗に伴う通期計画の上振れ着地や期末配当の増額可能性",
+                "新体制下における海外事業の成長戦略および次期ガイダンスの水準"
+              ],
+              "valuation_view": "cheap",
+              "dividend": {
+                "annual_yen": 146,
+                "yield_pct": 4.51,
+                "ex_date": "2027-01-28",
+                "payout_ratio_pct": 37.72
+              },
+              "earnings": {
+                "announcement_date": "2027-03-11",
+                "fiscal_year_end": "2027-01-31",
+                "fiscal_month": 1,
+                "is_estimate": true
+              },
+              "valuation": {
+                "sector": "Consumer Cyclical",
+                "industry": "Residential Construction",
+                "per": 8.7,
+                "forward_per": 8.8,
+                "pbr": 0.98,
+                "psr": 0.51,
+                "market_cap_oku": 21501,
+                "price_yen": 3316,
+                "target_price_yen": 3716,
+                "target_upside_pct": 12.1,
+                "revenue_growth_pct": 11.1,
+                "earnings_growth_pct": -17.7,
+                "profit_margin_pct": 5.82,
+                "roe_pct": 12.03,
+                "debt_to_equity": 77.2
+              },
+              "shareholder_benefit": "新潟県魚沼産コシヒカリ。1000株以上。権利確定1月。",
+              "shareholder_benefit_detail": {
+                "source": "minkabu",
+                "kind": "新潟県魚沼産コシヒカリ",
+                "month": "1",
+                "yield_pct": "---、配当利回りは4.37",
+                "min_shares": 1000,
+                "programs": [
+                  {
+                    "title": "新潟県魚沼産コシヒカリ",
+                    "tiers": [
+                      {
+                        "shares": "1,000株以上",
+                        "content": "5㎏",
+                        "note": "※魚沼産コシヒカリ（新米）の収穫状況等により、贈呈品を魚沼産以外のコシヒカリ（新米）に変更することがある。 ■贈呈時期 毎年10月下旬から11月初旬にかけて贈呈。"
+                      }
+                    ]
+                  }
+                ],
+                "summary": "新潟県魚沼産コシヒカリ。1000株以上。権利確定1月。",
+                "text": "新潟県魚沼産コシヒカリ。1000株以上。権利確定1月\n・1,000株以上: 5㎏（※魚沼産コシヒカリ（新米）の収穫状況等により、贈呈品を魚沼産以外のコシヒカリ（新米）に変更することがある。 ■贈呈時期 毎年10月下旬から11月初旬にかけて贈呈。）"
+              }
+            }
+          }
+        ],
+        "sellback": []
+      },
       {
         "date": "2026-12-11",
         "pnl": -1500,
@@ -5632,7 +5261,7 @@
               "valuation_view": "expensive",
               "dividend": {
                 "annual_yen": 80,
-                "yield_pct": 2.16,
+                "yield_pct": 2.18,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 32.24
               },
@@ -5645,14 +5274,14 @@
               "valuation": {
                 "sector": "Consumer Defensive",
                 "industry": "Discount Stores",
-                "per": 14.8,
-                "forward_per": 25.6,
-                "pbr": 2.34,
-                "psr": 0.84,
-                "market_cap_oku": 2303,
-                "price_yen": 3675,
+                "per": 14.9,
+                "forward_per": 25.7,
+                "pbr": 2.35,
+                "psr": 0.85,
+                "market_cap_oku": 2316,
+                "price_yen": 3695,
                 "target_price_yen": 4521,
-                "target_upside_pct": 23.0,
+                "target_upside_pct": 22.4,
                 "revenue_growth_pct": 13.4,
                 "earnings_growth_pct": 44.5,
                 "profit_margin_pct": 6.25,
@@ -5818,7 +5447,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 36,
-                "yield_pct": 3.99,
+                "yield_pct": 4.06,
                 "ex_date": "2027-02-25",
                 "payout_ratio_pct": 29.29
               },
@@ -5832,14 +5461,14 @@
               "valuation": {
                 "sector": "Consumer Cyclical",
                 "industry": "Auto & Truck Dealerships",
-                "per": 7.4,
-                "forward_per": 5.9,
-                "pbr": 0.96,
+                "per": 7.6,
+                "forward_per": 6.0,
+                "pbr": 0.98,
                 "psr": 0.15,
-                "market_cap_oku": 884,
-                "price_yen": 880,
+                "market_cap_oku": 904,
+                "price_yen": 900,
                 "target_price_yen": 1225,
-                "target_upside_pct": 39.2,
+                "target_upside_pct": 36.1,
                 "revenue_growth_pct": 17.8,
                 "earnings_growth_pct": -12.4,
                 "profit_margin_pct": 1.97,
@@ -5851,7 +5480,7 @@
                 "source": "minkabu",
                 "kind": "デジタルギフト",
                 "month": "2",
-                "yield_pct": "---、配当利回りは3.57",
+                "yield_pct": "---、配当利回りは3.49",
                 "min_shares": 100,
                 "programs": [
                   {
@@ -5912,7 +5541,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 66,
-                "yield_pct": 3.85,
+                "yield_pct": 3.97,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 29.19
               },
@@ -5924,14 +5553,14 @@
               "valuation": {
                 "sector": "Industrials",
                 "industry": "Conglomerates",
-                "per": 7.3,
+                "per": 7.4,
                 "forward_per": 4.0,
-                "pbr": 0.71,
+                "pbr": 0.72,
                 "psr": 0.11,
-                "market_cap_oku": 3186,
-                "price_yen": 1661,
+                "market_cap_oku": 3195,
+                "price_yen": 1672,
                 "target_price_yen": 1983,
-                "target_upside_pct": 19.4,
+                "target_upside_pct": 18.6,
                 "revenue_growth_pct": 18.6,
                 "earnings_growth_pct": 76.7,
                 "profit_margin_pct": 1.56,
@@ -6058,7 +5687,7 @@
               "valuation_view": "expensive",
               "dividend": {
                 "annual_yen": 16,
-                "yield_pct": 1.55,
+                "yield_pct": 1.59,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 34.03
               },
@@ -6071,14 +5700,14 @@
               "valuation": {
                 "sector": "Consumer Cyclical",
                 "industry": "Specialty Retail",
-                "per": 21.4,
-                "forward_per": 7.7,
-                "pbr": 6.83,
-                "psr": 5.7,
-                "market_cap_oku": 12195,
-                "price_yen": 1005,
+                "per": 22.3,
+                "forward_per": 7.8,
+                "pbr": 6.96,
+                "psr": 5.8,
+                "market_cap_oku": 12426,
+                "price_yen": 1024,
                 "target_price_yen": 1508,
-                "target_upside_pct": 50.0,
+                "target_upside_pct": 47.3,
                 "revenue_growth_pct": 24.9,
                 "earnings_growth_pct": 1.5,
                 "profit_margin_pct": 26.29,
@@ -6329,9 +5958,9 @@
       },
       {
         "date": "2026-11-12",
-        "pnl": -39500,
+        "pnl": -32100,
         "new_buy_count": 1,
-        "sellback_count": 5,
+        "sellback_count": 6,
         "new_buy": [
           {
             "code": "1605",
@@ -6368,6 +5997,13 @@
             "mark": "返売",
             "close": 2527,
             "pnl": 12500
+          },
+          {
+            "code": "7282",
+            "name": "豊田合成",
+            "mark": "返売",
+            "close": 1078,
+            "pnl": 7400
           },
           {
             "code": "7988",
@@ -6414,7 +6050,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 75,
-                "yield_pct": 4.37,
+                "yield_pct": 4.56,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 32.15
               },
@@ -6426,14 +6062,14 @@
               "valuation": {
                 "sector": "Basic Materials",
                 "industry": "Specialty Chemicals",
-                "per": 7.0,
-                "forward_per": 3.6,
-                "pbr": 0.67,
-                "psr": 0.32,
-                "market_cap_oku": 5940,
-                "price_yen": 1643,
+                "per": 7.2,
+                "forward_per": 3.7,
+                "pbr": 0.68,
+                "psr": 0.33,
+                "market_cap_oku": 6057,
+                "price_yen": 1676,
                 "target_price_yen": 2377,
-                "target_upside_pct": 44.7,
+                "target_upside_pct": 41.8,
                 "revenue_growth_pct": 30.3,
                 "earnings_growth_pct": 2.91,
                 "profit_margin_pct": 4.65,
@@ -6502,7 +6138,7 @@
               "valuation_view": "expensive",
               "dividend": {
                 "annual_yen": 56,
-                "yield_pct": 1.93,
+                "yield_pct": 1.99,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 45.9
               },
@@ -6515,14 +6151,14 @@
               "valuation": {
                 "sector": "Industrials",
                 "industry": "Conglomerates",
-                "per": 23.5,
-                "forward_per": 31.4,
-                "pbr": 1.09,
-                "psr": 1.65,
-                "market_cap_oku": 35535,
-                "price_yen": 2810,
+                "per": 23.9,
+                "forward_per": 31.9,
+                "pbr": 1.11,
+                "psr": 1.68,
+                "market_cap_oku": 36136,
+                "price_yen": 2858,
                 "target_price_yen": 3638,
-                "target_upside_pct": 29.5,
+                "target_upside_pct": 27.3,
                 "revenue_growth_pct": 7.7,
                 "earnings_growth_pct": -23.7,
                 "profit_margin_pct": 7.36,
@@ -6534,7 +6170,7 @@
                 "source": "minkabu",
                 "kind": "QUOカード、カタログギフト",
                 "month": "3",
-                "yield_pct": "---、配当利回りは1.99",
+                "yield_pct": "---、配当利回りは1.96",
                 "min_shares": 100,
                 "programs": [
                   {
@@ -6659,7 +6295,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 75,
-                "yield_pct": 2.89,
+                "yield_pct": 2.91,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 42.34
               },
@@ -6672,14 +6308,14 @@
               "valuation": {
                 "sector": "Industrials",
                 "industry": "Engineering & Construction",
-                "per": 14.5,
-                "forward_per": 21.7,
-                "pbr": 1.49,
-                "psr": 0.64,
-                "market_cap_oku": 5219,
-                "price_yen": 2574,
+                "per": 14.6,
+                "forward_per": 21.9,
+                "pbr": 1.5,
+                "psr": 0.65,
+                "market_cap_oku": 5244,
+                "price_yen": 2591,
                 "target_price_yen": 2950,
-                "target_upside_pct": 14.6,
+                "target_upside_pct": 13.9,
                 "revenue_growth_pct": 4.4,
                 "earnings_growth_pct": 31.2,
                 "profit_margin_pct": 4.45,
@@ -6751,7 +6387,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 74,
-                "yield_pct": 2.78,
+                "yield_pct": 2.83,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 39.3
               },
@@ -6763,14 +6399,14 @@
               "valuation": {
                 "sector": "Basic Materials",
                 "industry": "Specialty Chemicals",
-                "per": 14.3,
-                "forward_per": 15.8,
-                "pbr": 1.95,
-                "psr": 2.01,
-                "market_cap_oku": 5806,
-                "price_yen": 2614,
+                "per": 14.5,
+                "forward_per": 16.0,
+                "pbr": 1.97,
+                "psr": 2.04,
+                "market_cap_oku": 5881,
+                "price_yen": 2648,
                 "target_price_yen": 3600,
-                "target_upside_pct": 37.7,
+                "target_upside_pct": 36.0,
                 "revenue_growth_pct": 33.0,
                 "earnings_growth_pct": 42.1,
                 "profit_margin_pct": 14.6,
@@ -6961,7 +6597,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 45,
-                "yield_pct": 2.92,
+                "yield_pct": 2.99,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 30.21
               },
@@ -6973,14 +6609,14 @@
               "valuation": {
                 "sector": "Energy",
                 "industry": "Oil & Gas E&P",
-                "per": 6.7,
-                "forward_per": 10.0,
-                "pbr": 0.61,
-                "psr": 1.19,
-                "market_cap_oku": 3858,
-                "price_yen": 1507,
-                "target_price_yen": 1935,
-                "target_upside_pct": 28.4,
+                "per": 6.6,
+                "forward_per": 9.8,
+                "pbr": 0.6,
+                "psr": 1.16,
+                "market_cap_oku": 3779,
+                "price_yen": 1476,
+                "target_price_yen": 1905,
+                "target_upside_pct": 29.1,
                 "revenue_growth_pct": 2.6,
                 "earnings_growth_pct": 1.43,
                 "profit_margin_pct": 17.6,
@@ -7083,7 +6719,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 60,
-                "yield_pct": 1.48,
+                "yield_pct": 1.52,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 38.64
               },
@@ -7096,14 +6732,14 @@
               "valuation": {
                 "sector": "Technology",
                 "industry": "Information Technology Services",
-                "per": 25.7,
-                "forward_per": 26.1,
-                "pbr": 3.34,
-                "psr": 1.9,
-                "market_cap_oku": 67753,
-                "price_yen": 3955,
-                "target_price_yen": 4819,
-                "target_upside_pct": 21.8,
+                "per": 25.1,
+                "forward_per": 25.4,
+                "pbr": 3.26,
+                "psr": 1.86,
+                "market_cap_oku": 66092,
+                "price_yen": 3858,
+                "target_price_yen": 4858,
+                "target_upside_pct": 25.9,
                 "revenue_growth_pct": 3.7,
                 "earnings_growth_pct": -51.8,
                 "profit_margin_pct": 7.58,
@@ -7225,7 +6861,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 35,
-                "yield_pct": 1.22,
+                "yield_pct": 1.25,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 51.15
               },
@@ -7238,14 +6874,14 @@
               "valuation": {
                 "sector": "Consumer Defensive",
                 "industry": "Confectioners",
-                "per": 31.8,
-                "forward_per": 30.4,
-                "pbr": 8.88,
-                "psr": 5.24,
-                "market_cap_oku": 4328,
-                "price_yen": 2802,
+                "per": 32.3,
+                "forward_per": 30.9,
+                "pbr": 9.01,
+                "psr": 5.31,
+                "market_cap_oku": 4392,
+                "price_yen": 2842,
                 "target_price_yen": 3233,
-                "target_upside_pct": 15.4,
+                "target_upside_pct": 13.8,
                 "revenue_growth_pct": 11.5,
                 "earnings_growth_pct": 22.1,
                 "profit_margin_pct": 16.44,
@@ -7256,7 +6892,7 @@
                 "source": "minkabu",
                 "kind": "自社グループ製品詰合せ",
                 "month": "3",
-                "yield_pct": "1.04",
+                "yield_pct": "1.07",
                 "min_shares": 100,
                 "programs": [
                   {
@@ -7316,14 +6952,14 @@
               "valuation": {
                 "sector": "Consumer Cyclical",
                 "industry": "Auto Parts",
-                "per": 29.9,
-                "forward_per": 9.8,
-                "pbr": 0.73,
-                "psr": 0.29,
-                "market_cap_oku": 15239,
-                "price_yen": 2228,
+                "per": 30.8,
+                "forward_per": 10.0,
+                "pbr": 0.75,
+                "psr": 0.3,
+                "market_cap_oku": 15687,
+                "price_yen": 2294,
                 "target_price_yen": 2508,
-                "target_upside_pct": 12.6,
+                "target_upside_pct": 9.3,
                 "revenue_growth_pct": 6.9,
                 "earnings_growth_pct": -37.5,
                 "profit_margin_pct": 2.86,
@@ -7368,7 +7004,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 64,
-                "yield_pct": 3.0,
+                "yield_pct": 3.04,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 38.47
               },
@@ -7380,14 +7016,14 @@
               "valuation": {
                 "sector": "Consumer Cyclical",
                 "industry": "Apparel Manufacturing",
-                "per": 12.7,
+                "per": 12.8,
                 "forward_per": 3.5,
-                "pbr": 2.2,
-                "psr": 2.09,
-                "market_cap_oku": 2884,
-                "price_yen": 2107,
+                "pbr": 2.22,
+                "psr": 2.11,
+                "market_cap_oku": 2917,
+                "price_yen": 2131,
                 "target_price_yen": 2660,
-                "target_upside_pct": 26.2,
+                "target_upside_pct": 24.8,
                 "revenue_growth_pct": 2.5,
                 "earnings_growth_pct": -9.1,
                 "profit_margin_pct": 16.52,
@@ -7399,7 +7035,7 @@
                 "source": "minkabu",
                 "kind": "自社商品、自社ＥＣサイト割引",
                 "month": "3",
-                "yield_pct": "---、配当利回りは3.32",
+                "yield_pct": "---、配当利回りは3.28",
                 "min_shares": 100,
                 "programs": [
                   {
@@ -7468,7 +7104,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 84,
-                "yield_pct": 2.97,
+                "yield_pct": 2.94,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 43.62
               },
@@ -7482,13 +7118,13 @@
                 "sector": "Communication Services",
                 "industry": "Telecom Services",
                 "per": 15.2,
-                "forward_per": 1228.1,
+                "forward_per": 1226.8,
                 "pbr": 2.11,
                 "psr": 1.7,
-                "market_cap_oku": 105404,
-                "price_yen": 2862,
-                "target_price_yen": 3087,
-                "target_upside_pct": 7.9,
+                "market_cap_oku": 105293,
+                "price_yen": 2858,
+                "target_price_yen": 3175,
+                "target_upside_pct": 11.1,
                 "revenue_growth_pct": 5.8,
                 "earnings_growth_pct": -8.3,
                 "profit_margin_pct": 11.44,
@@ -7547,7 +7183,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 9,
-                "yield_pct": 3.6,
+                "yield_pct": 3.56,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 74.87
               },
@@ -7560,14 +7196,14 @@
               "valuation": {
                 "sector": "Communication Services",
                 "industry": "Telecom Services",
-                "per": 21.0,
-                "forward_per": 21.1,
-                "pbr": 3.76,
+                "per": 21.2,
+                "forward_per": 21.2,
+                "pbr": 3.78,
                 "psr": 1.58,
-                "market_cap_oku": 117207,
-                "price_yen": 245,
-                "target_price_yen": 275,
-                "target_upside_pct": 12.2,
+                "market_cap_oku": 117782,
+                "price_yen": 246,
+                "target_price_yen": 277,
+                "target_upside_pct": 12.6,
                 "revenue_growth_pct": 13.9,
                 "earnings_growth_pct": 6.0,
                 "profit_margin_pct": 7.62,
@@ -7579,7 +7215,7 @@
                 "source": "minkabu",
                 "kind": "PayPayマネーライト",
                 "month": "3",
-                "yield_pct": "---、配当利回りは3.60",
+                "yield_pct": "---、配当利回りは3.58",
                 "min_shares": 100,
                 "programs": [
                   {
@@ -7611,9 +7247,9 @@
       },
       {
         "date": "2026-10-29",
-        "pnl": -10600,
+        "pnl": 0,
         "new_buy_count": 2,
-        "sellback_count": 1,
+        "sellback_count": 0,
         "new_buy": [
           {
             "code": "8584",
@@ -7643,7 +7279,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 200,
-                "yield_pct": 5.91,
+                "yield_pct": 5.96,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 65.44
               },
@@ -7657,13 +7293,13 @@
                 "sector": "Financial Services",
                 "industry": "Credit Services",
                 "per": 11.0,
-                "forward_per": 6.5,
+                "forward_per": 6.6,
                 "pbr": 0.49,
-                "psr": 0.77,
-                "market_cap_oku": 1503,
-                "price_yen": 3355,
+                "psr": 0.78,
+                "market_cap_oku": 1509,
+                "price_yen": 3370,
                 "target_price_yen": 3400,
-                "target_upside_pct": 1.3,
+                "target_upside_pct": 0.9,
                 "revenue_growth_pct": 0.2,
                 "earnings_growth_pct": -27.7,
                 "profit_margin_pct": 7.43,
@@ -7702,7 +7338,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 88,
-                "yield_pct": 2.56,
+                "yield_pct": 2.67,
                 "ex_date": "2026-09-29",
                 "payout_ratio_pct": 33.02
               },
@@ -7715,14 +7351,14 @@
               "valuation": {
                 "sector": "Communication Services",
                 "industry": "Telecom Services",
-                "per": 15.3,
-                "forward_per": 21.4,
-                "pbr": 2.05,
-                "psr": 0.95,
-                "market_cap_oku": 2965,
-                "price_yen": 3286,
-                "target_price_yen": 4707,
-                "target_upside_pct": 43.2,
+                "per": 15.5,
+                "forward_per": 21.8,
+                "pbr": 2.09,
+                "psr": 0.96,
+                "market_cap_oku": 3011,
+                "price_yen": 3337,
+                "target_price_yen": 4600,
+                "target_upside_pct": 37.8,
                 "revenue_growth_pct": 15.8,
                 "earnings_growth_pct": 1.32,
                 "profit_margin_pct": 6.75,
@@ -7753,21 +7389,13 @@
             }
           }
         ],
-        "sellback": [
-          {
-            "code": "7282",
-            "name": "豊田合成",
-            "mark": "返売",
-            "close": 950,
-            "pnl": -10600
-          }
-        ]
+        "sellback": []
       },
       {
         "date": "2026-10-28",
-        "pnl": 2200,
+        "pnl": 0,
         "new_buy_count": 1,
-        "sellback_count": 1,
+        "sellback_count": 0,
         "new_buy": [
           {
             "code": "6849",
@@ -7798,7 +7426,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 32,
-                "yield_pct": 2.17,
+                "yield_pct": 2.23,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 43.48
               },
@@ -7810,14 +7438,14 @@
               "valuation": {
                 "sector": "Healthcare",
                 "industry": "Medical Devices",
-                "per": 19.5,
-                "forward_per": 13.1,
-                "pbr": 1.27,
-                "psr": 1.0,
-                "market_cap_oku": 2310,
-                "price_yen": 1435,
-                "target_price_yen": 1692,
-                "target_upside_pct": 17.9,
+                "per": 20.2,
+                "forward_per": 13.5,
+                "pbr": 1.32,
+                "psr": 1.04,
+                "market_cap_oku": 2395,
+                "price_yen": 1488,
+                "target_price_yen": 1655,
+                "target_upside_pct": 11.2,
                 "revenue_growth_pct": -3.7,
                 "earnings_growth_pct": -36.5,
                 "profit_margin_pct": 5.19,
@@ -7828,21 +7456,13 @@
             }
           }
         ],
-        "sellback": [
-          {
-            "code": "5076",
-            "name": "インフロニア・ホールディングス",
-            "mark": "返売",
-            "close": 2301,
-            "pnl": 2200
-          }
-        ]
+        "sellback": []
       },
       {
         "date": "2026-10-27",
-        "pnl": 50100,
-        "new_buy_count": 6,
-        "sellback_count": 3,
+        "pnl": 0,
+        "new_buy_count": 7,
+        "sellback_count": 0,
         "new_buy": [
           {
             "code": "5802",
@@ -7872,7 +7492,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 45,
-                "yield_pct": 3.0,
+                "yield_pct": 3.16,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 1.3
               },
@@ -7885,14 +7505,14 @@
               "valuation": {
                 "sector": "Consumer Cyclical",
                 "industry": "Auto Parts",
-                "per": 14.3,
+                "per": 14.2,
                 "forward_per": 6.4,
                 "pbr": 1.54,
                 "psr": 0.81,
-                "market_cap_oku": 44402,
-                "price_yen": 1423,
-                "target_price_yen": 3044,
-                "target_upside_pct": 113.9,
+                "market_cap_oku": 44370,
+                "price_yen": 1422,
+                "target_price_yen": 2631,
+                "target_upside_pct": 85.0,
                 "revenue_growth_pct": 17.1,
                 "earnings_growth_pct": 48.0,
                 "profit_margin_pct": 7.83,
@@ -7928,7 +7548,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 88,
-                "yield_pct": 3.15,
+                "yield_pct": 3.26,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 33.87
               },
@@ -7941,14 +7561,14 @@
               "valuation": {
                 "sector": "Consumer Cyclical",
                 "industry": "Auto Parts",
-                "per": 12.5,
-                "forward_per": 14.2,
-                "pbr": 1.17,
-                "psr": 0.63,
-                "market_cap_oku": 5476,
-                "price_yen": 2702,
+                "per": 12.9,
+                "forward_per": 14.6,
+                "pbr": 1.2,
+                "psr": 0.65,
+                "market_cap_oku": 5631,
+                "price_yen": 2778,
                 "target_price_yen": 4420,
-                "target_upside_pct": 63.6,
+                "target_upside_pct": 59.1,
                 "revenue_growth_pct": 15.8,
                 "earnings_growth_pct": 1.84,
                 "profit_margin_pct": 5.06,
@@ -7984,7 +7604,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 56,
-                "yield_pct": 1.95,
+                "yield_pct": 2.03,
                 "ex_date": "2027-02-25",
                 "payout_ratio_pct": 12.27
               },
@@ -7996,14 +7616,14 @@
               "valuation": {
                 "sector": "Technology",
                 "industry": "Semiconductor Equipment & Materials",
-                "per": 19.9,
-                "forward_per": 20.0,
-                "pbr": 3.26,
-                "psr": 3.34,
-                "market_cap_oku": 4775,
-                "price_yen": 2753,
-                "target_price_yen": 6475,
-                "target_upside_pct": 135.2,
+                "per": 20.3,
+                "forward_per": 20.5,
+                "pbr": 3.33,
+                "psr": 3.41,
+                "market_cap_oku": 4878,
+                "price_yen": 2812,
+                "target_price_yen": 6300,
+                "target_upside_pct": 124.0,
                 "revenue_growth_pct": 30.7,
                 "earnings_growth_pct": 36.5,
                 "profit_margin_pct": 16.8,
@@ -8053,7 +7673,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 47,
-                "yield_pct": 1.55,
+                "yield_pct": 1.61,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 33.86
               },
@@ -8066,14 +7686,14 @@
               "valuation": {
                 "sector": "Technology",
                 "industry": "Consumer Electronics",
-                "per": 21.0,
-                "forward_per": 17.2,
-                "pbr": 1.27,
-                "psr": 0.82,
-                "market_cap_oku": 68010,
-                "price_yen": 2912,
-                "target_price_yen": 4986,
-                "target_upside_pct": 71.2,
+                "per": 20.9,
+                "forward_per": 17.1,
+                "pbr": 1.26,
+                "psr": 0.81,
+                "market_cap_oku": 67613,
+                "price_yen": 2896,
+                "target_price_yen": 5065,
+                "target_upside_pct": 74.9,
                 "revenue_growth_pct": 7.8,
                 "earnings_growth_pct": 99.8,
                 "profit_margin_pct": 3.89,
@@ -8082,37 +7702,21 @@
               },
               "shareholder_benefit": "なし"
             }
+          },
+          {
+            "code": "7282",
+            "name": "豊田合成",
+            "mark": "新買",
+            "close": 1004
           }
         ],
-        "sellback": [
-          {
-            "code": "1719",
-            "name": "安藤ハザマ",
-            "mark": "返売",
-            "close": 1789,
-            "pnl": 7300
-          },
-          {
-            "code": "2782",
-            "name": "セリア",
-            "mark": "返売",
-            "close": 4395,
-            "pnl": 31000
-          },
-          {
-            "code": "8194",
-            "name": "ライフコーポレーション",
-            "mark": "返売",
-            "close": 2472,
-            "pnl": 11800
-          }
-        ]
+        "sellback": []
       },
       {
         "date": "2026-10-23",
-        "pnl": -31500,
+        "pnl": -49700,
         "new_buy_count": 1,
-        "sellback_count": 3,
+        "sellback_count": 2,
         "new_buy": [
           {
             "code": "2379",
@@ -8142,7 +7746,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 96,
-                "yield_pct": 6.4,
+                "yield_pct": 6.48,
                 "ex_date": "2027-02-25",
                 "payout_ratio_pct": 3.03
               },
@@ -8154,14 +7758,14 @@
               "valuation": {
                 "sector": "Communication Services",
                 "industry": "Internet Content & Information",
-                "per": 46.7,
-                "forward_per": 7.4,
-                "pbr": 2.3,
-                "psr": 1.5,
-                "market_cap_oku": 775,
-                "price_yen": 1482,
-                "target_price_yen": 1400,
-                "target_upside_pct": -5.5,
+                "per": 47.5,
+                "forward_per": 7.6,
+                "pbr": 2.34,
+                "psr": 1.53,
+                "market_cap_oku": 789,
+                "price_yen": 1508,
+                "target_price_yen": 1250,
+                "target_upside_pct": -17.1,
                 "revenue_growth_pct": -9.4,
                 "profit_margin_pct": 3.23,
                 "roe_pct": 4.66,
@@ -8172,7 +7776,7 @@
                 "source": "minkabu",
                 "kind": "オリジナルQUOカード",
                 "month": "2",
-                "yield_pct": "0.66",
+                "yield_pct": "0.67",
                 "min_shares": 100,
                 "programs": [
                   {
@@ -8198,13 +7802,6 @@
           }
         ],
         "sellback": [
-          {
-            "code": "3107",
-            "name": "ダイワボウホールディングス",
-            "mark": "返売",
-            "close": 3743,
-            "pnl": 18200
-          },
           {
             "code": "5802",
             "name": "住友電気工業",
@@ -8255,7 +7852,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 20,
-                "yield_pct": 89.0,
+                "yield_pct": 95.0,
                 "ex_date": "2026-12-29",
                 "payout_ratio_pct": 2.14
               },
@@ -8268,13 +7865,13 @@
               "valuation": {
                 "sector": "Technology",
                 "industry": "Semiconductor Equipment & Materials",
-                "forward_per": 42.6,
-                "pbr": 1.3,
-                "psr": 1.67,
-                "market_cap_oku": 7329,
-                "price_yen": 2096,
+                "forward_per": 43.5,
+                "pbr": 1.32,
+                "psr": 1.71,
+                "market_cap_oku": 7491,
+                "price_yen": 2142,
                 "target_price_yen": 3321,
-                "target_upside_pct": 58.4,
+                "target_upside_pct": 55.0,
                 "revenue_growth_pct": 18.6,
                 "profit_margin_pct": -4.15,
                 "roe_pct": -2.78,
@@ -8309,7 +7906,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 45,
-                "yield_pct": 3.0,
+                "yield_pct": 3.16,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 1.3
               },
@@ -8326,10 +7923,10 @@
                 "forward_per": 6.4,
                 "pbr": 1.54,
                 "psr": 0.81,
-                "market_cap_oku": 44402,
-                "price_yen": 1423,
-                "target_price_yen": 3044,
-                "target_upside_pct": 113.9,
+                "market_cap_oku": 44386,
+                "price_yen": 1422,
+                "target_price_yen": 2631,
+                "target_upside_pct": 85.0,
                 "revenue_growth_pct": 17.1,
                 "earnings_growth_pct": 48.0,
                 "profit_margin_pct": 7.83,
@@ -8371,7 +7968,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 50,
-                "yield_pct": 1.62,
+                "yield_pct": 1.71,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 2.22
               },
@@ -8383,13 +7980,13 @@
               "valuation": {
                 "sector": "Technology",
                 "industry": "Semiconductors",
-                "forward_per": 33.7,
-                "pbr": 1.48,
-                "psr": 2.19,
-                "market_cap_oku": 11300,
-                "price_yen": 2927,
+                "forward_per": 34.7,
+                "pbr": 1.53,
+                "psr": 2.26,
+                "market_cap_oku": 11652,
+                "price_yen": 3018,
                 "target_price_yen": 5177,
-                "target_upside_pct": 76.9,
+                "target_upside_pct": 71.5,
                 "revenue_growth_pct": 12.3,
                 "earnings_growth_pct": -10.7,
                 "profit_margin_pct": -29.66,
@@ -8404,9 +8001,9 @@
       },
       {
         "date": "2026-10-20",
-        "pnl": -2300,
+        "pnl": 0,
         "new_buy_count": 2,
-        "sellback_count": 2,
+        "sellback_count": 0,
         "new_buy": [
           {
             "code": "7599",
@@ -8436,7 +8033,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 36,
-                "yield_pct": 3.99,
+                "yield_pct": 4.06,
                 "ex_date": "2027-02-25",
                 "payout_ratio_pct": 29.29
               },
@@ -8450,14 +8047,14 @@
               "valuation": {
                 "sector": "Consumer Cyclical",
                 "industry": "Auto & Truck Dealerships",
-                "per": 7.4,
-                "forward_per": 5.9,
-                "pbr": 0.96,
+                "per": 7.6,
+                "forward_per": 6.0,
+                "pbr": 0.98,
                 "psr": 0.15,
-                "market_cap_oku": 884,
-                "price_yen": 880,
+                "market_cap_oku": 904,
+                "price_yen": 900,
                 "target_price_yen": 1225,
-                "target_upside_pct": 39.2,
+                "target_upside_pct": 36.1,
                 "revenue_growth_pct": 17.8,
                 "earnings_growth_pct": -12.4,
                 "profit_margin_pct": 1.97,
@@ -8469,7 +8066,7 @@
                 "source": "minkabu",
                 "kind": "デジタルギフト",
                 "month": "2",
-                "yield_pct": "---、配当利回りは3.57",
+                "yield_pct": "---、配当利回りは3.49",
                 "min_shares": 100,
                 "programs": [
                   {
@@ -8539,14 +8136,14 @@
               "valuation": {
                 "sector": "Healthcare",
                 "industry": "Medical Devices",
-                "per": 23.3,
-                "forward_per": 15.6,
-                "pbr": 2.76,
-                "psr": 1.95,
-                "market_cap_oku": 20832,
-                "price_yen": 1960,
-                "target_price_yen": 2102,
-                "target_upside_pct": 7.2,
+                "per": 23.8,
+                "forward_per": 15.9,
+                "pbr": 2.82,
+                "psr": 2.0,
+                "market_cap_oku": 21294,
+                "price_yen": 2004,
+                "target_price_yen": 2002,
+                "target_upside_pct": -0.1,
                 "revenue_growth_pct": 8.6,
                 "earnings_growth_pct": 71.7,
                 "profit_margin_pct": 8.55,
@@ -8557,22 +8154,7 @@
             }
           }
         ],
-        "sellback": [
-          {
-            "code": "1925",
-            "name": "大和ハウス工業",
-            "mark": "返売",
-            "close": 2280,
-            "pnl": 12200
-          },
-          {
-            "code": "2379",
-            "name": "ディップ",
-            "mark": "返売",
-            "close": 1521,
-            "pnl": -14500
-          }
-        ]
+        "sellback": []
       },
       {
         "date": "2026-10-19",
@@ -8608,7 +8190,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 90,
-                "yield_pct": 2.78,
+                "yield_pct": 3.25,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 23.08
               },
@@ -8621,14 +8203,14 @@
               "valuation": {
                 "sector": "Industrials",
                 "industry": "Conglomerates",
-                "per": 9.5,
-                "forward_per": 12.8,
-                "pbr": 1.61,
-                "psr": 0.56,
-                "market_cap_oku": 6351,
-                "price_yen": 2771,
+                "per": 9.8,
+                "forward_per": 13.2,
+                "pbr": 1.66,
+                "psr": 0.58,
+                "market_cap_oku": 6569,
+                "price_yen": 2866,
                 "target_price_yen": 2557,
-                "target_upside_pct": -7.7,
+                "target_upside_pct": -10.8,
                 "revenue_growth_pct": 6.2,
                 "profit_margin_pct": -2.36,
                 "roe_pct": -6.56,
@@ -8639,7 +8221,7 @@
                 "source": "minkabu",
                 "kind": "カタログギフト",
                 "month": "3",
-                "yield_pct": "0.46",
+                "yield_pct": "0.54",
                 "min_shares": 100,
                 "programs": [
                   {
@@ -8701,7 +8283,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 40,
-                "yield_pct": 2.56,
+                "yield_pct": 2.66,
                 "ex_date": "2026-12-29",
                 "payout_ratio_pct": 36.63
               },
@@ -8713,14 +8295,14 @@
               "valuation": {
                 "sector": "Basic Materials",
                 "industry": "Specialty Chemicals",
-                "per": 15.9,
-                "forward_per": 17.2,
-                "pbr": 0.97,
+                "per": 16.0,
+                "forward_per": 17.3,
+                "pbr": 0.98,
                 "psr": 0.85,
-                "market_cap_oku": 3039,
-                "price_yen": 1502,
-                "target_price_yen": 2425,
-                "target_upside_pct": 61.5,
+                "market_cap_oku": 3063,
+                "price_yen": 1514,
+                "target_price_yen": 2400,
+                "target_upside_pct": 58.5,
                 "revenue_growth_pct": 26.1,
                 "earnings_growth_pct": 20.5,
                 "profit_margin_pct": 5.62,
@@ -8732,7 +8314,7 @@
                 "source": "minkabu",
                 "kind": "カタログギフト",
                 "month": "12",
-                "yield_pct": "---、配当利回りは2.66",
+                "yield_pct": "---、配当利回りは2.64",
                 "min_shares": 100,
                 "programs": [
                   {
@@ -8787,7 +8369,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 60,
-                "yield_pct": 2.03,
+                "yield_pct": 2.09,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 18.19
               },
@@ -8799,14 +8381,14 @@
               "valuation": {
                 "sector": "Technology",
                 "industry": "Electronic Components",
-                "per": 9.5,
-                "forward_per": 13.4,
-                "pbr": 1.24,
-                "psr": 0.65,
-                "market_cap_oku": 11516,
-                "price_yen": 2868,
+                "per": 9.9,
+                "forward_per": 13.9,
+                "pbr": 1.29,
+                "psr": 0.67,
+                "market_cap_oku": 11966,
+                "price_yen": 2980,
                 "target_price_yen": 4605,
-                "target_upside_pct": 60.6,
+                "target_upside_pct": 54.5,
                 "revenue_growth_pct": 12.8,
                 "earnings_growth_pct": 67.9,
                 "profit_margin_pct": 6.83,
@@ -8845,7 +8427,7 @@
               "valuation_view": "fair",
               "dividend": {
                 "annual_yen": 47,
-                "yield_pct": 1.55,
+                "yield_pct": 1.61,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 33.86
               },
@@ -8858,14 +8440,14 @@
               "valuation": {
                 "sector": "Technology",
                 "industry": "Consumer Electronics",
-                "per": 21.0,
-                "forward_per": 17.2,
-                "pbr": 1.27,
-                "psr": 0.82,
-                "market_cap_oku": 68010,
-                "price_yen": 2912,
-                "target_price_yen": 4986,
-                "target_upside_pct": 71.2,
+                "per": 20.8,
+                "forward_per": 17.1,
+                "pbr": 1.26,
+                "psr": 0.81,
+                "market_cap_oku": 67566,
+                "price_yen": 2894,
+                "target_price_yen": 5065,
+                "target_upside_pct": 75.0,
                 "revenue_growth_pct": 7.8,
                 "earnings_growth_pct": 99.8,
                 "profit_margin_pct": 3.89,
@@ -8903,7 +8485,7 @@
               "valuation_view": "cheap",
               "dividend": {
                 "annual_yen": 44,
-                "yield_pct": 1.7,
+                "yield_pct": 1.74,
                 "ex_date": "2027-03-30",
                 "payout_ratio_pct": 20.66
               },
@@ -8916,14 +8498,14 @@
               "valuation": {
                 "sector": "Industrials",
                 "industry": "Conglomerates",
-                "per": 12.0,
-                "forward_per": 12.9,
-                "pbr": 0.86,
-                "psr": 0.7,
-                "market_cap_oku": 10681,
-                "price_yen": 2532,
+                "per": 12.3,
+                "forward_per": 13.2,
+                "pbr": 0.88,
+                "psr": 0.71,
+                "market_cap_oku": 10960,
+                "price_yen": 2598,
                 "target_price_yen": 3040,
-                "target_upside_pct": 20.1,
+                "target_upside_pct": 17.0,
                 "revenue_growth_pct": 4.6,
                 "earnings_growth_pct": 64.9,
                 "profit_margin_pct": 5.92,
@@ -8932,447 +8514,6 @@
               },
               "shareholder_benefit": "なし"
             }
-          }
-        ],
-        "sellback": []
-      },
-      {
-        "date": "2026-10-15",
-        "pnl": 0,
-        "new_buy_count": 4,
-        "sellback_count": 0,
-        "new_buy": [
-          {
-            "code": "1419",
-            "name": "タマホーム",
-            "mark": "新買",
-            "close": 2865,
-            "quality": {
-              "code": "1419",
-              "stars": 3,
-              "background": "国内の住宅着工戸数の伸び悩みや建築資材価格の高止まり、長期金利の上昇懸念などを背景に、戸建て住宅セクター全体への警戒感が重荷となっています。個別での新たな悪材料発表はないものの、セクター全般の軟調な地合いに押される形で下値を模索する展開が続いています。",
-              "risk_factors": [
-                "建築資材価格の高止まりおよび労務費上昇による採算性悪化の長期化",
-                "国内長期金利上昇に伴う住宅ローン金利上昇と注文住宅需要の減退",
-                "業績低迷に伴う将来的な減配リスク（配当維持方針の後退）"
-              ],
-              "confidence": "medium",
-              "sources": [
-                "https://www.tamahome.jp/ir/"
-              ],
-              "material_analysis": "目立った個別ニュースはなく材料難。資材高と住宅需要鈍化の懸念がくすぶる一方、高配当利回りが下値を支える構図です。",
-              "fundamental_summary": "足元の売上高成長率は前年同期比マイナス圏にあり、利益率も0.37%と資材価格高騰の影響を受けて収益性の圧迫が続いています。PERは一時的な利益水準の低下により100倍を超えて割高に見えますが、PBRは3.55倍程度で推移しています。最大の強みは4.6%を超える高い配当利回りであり、株主優待（QUOカード）も含めたインカムゲイン需要が強力な下値支持要因となります。次回決算発表は7月上旬予定であり、当面の決算イベント通過リスクは低めです。",
-              "technical_view": "節目の2,800円を割り込み、心理的節目となる2,700円から2,750円水準の過去の安値支持帯に向けた調整局面となっています。上値は直近の下落起点となった2,900円近辺および各移動平均線が戻り売りの抵抗帯として意識されます。",
-              "watch_points": [
-                "4.6%超の配当利回りを意識したインカム狙いの買いによる2,750円近辺での下げ止まり確認",
-                "月次の受注速報における前年比回復の兆し"
-              ],
-              "valuation_view": "fair",
-              "dividend": {
-                "annual_yen": 130,
-                "yield_pct": 6.53,
-                "ex_date": "2027-05-28",
-                "payout_ratio_pct": 5.05
-              },
-              "earnings": {
-                "announcement_date": "2025-07-09",
-                "announcement_date_end": "2025-07-14",
-                "fiscal_year_end": "2027-05-31",
-                "fiscal_month": 5,
-                "is_estimate": true
-              },
-              "valuation": {
-                "sector": "Consumer Cyclical",
-                "industry": "Residential Construction",
-                "per": 80.6,
-                "pbr": 2.55,
-                "psr": 0.29,
-                "market_cap_oku": 578,
-                "price_yen": 1995,
-                "target_price_yen": 2600,
-                "target_upside_pct": 30.3,
-                "revenue_growth_pct": -5.1,
-                "profit_margin_pct": 0.37,
-                "roe_pct": 3.01,
-                "debt_to_equity": 140.3
-              },
-              "shareholder_benefit": "オリジナルQUOカード 金券。100株以上。権利確定11月。",
-              "shareholder_benefit_detail": {
-                "source": "minkabu",
-                "min_shares": 100,
-                "kind": "オリジナルQUOカード 金券",
-                "month": "11",
-                "programs": [
-                  {
-                    "title": "オリジナルQUOカード",
-                    "tiers": [
-                      {
-                        "shares": "100株以上",
-                        "content": "【3年未満保有株主】 2,000円相当 【3年以上保有株主】 4,000円相当",
-                        "note": "■継続保有期間について 株式取得日を始期とさせていただきます。株主名簿に記載されている株主番号が変更されると、保有期間が中断されてしまいますのでご注意ください。 ■贈呈時期 1月下旬頃"
-                      }
-                    ]
-                  }
-                ],
-                "summary": "オリジナルQUOカード 金券。100株以上。権利確定11月。",
-                "text": "オリジナルQUOカード 金券。100株以上。権利確定11月\n・100株以上: 【3年未満保有株主】 2,000円相当 【3年以上保有株主】 4,000円相当（■継続保有期間について 株式取得日を始期とさせていただきます。株主名簿に記載されている株主番号が変更されると、保有期間が中断されてしまいますのでご注意ください。 ■贈呈時期 1月下旬頃）"
-              }
-            }
-          },
-          {
-            "code": "2379",
-            "name": "ディップ",
-            "mark": "新買",
-            "close": 1666,
-            "quality": {
-              "code": "2379",
-              "stars": 4,
-              "background": "直近で固有の突発的悪材料は出ていないものの、求人広告・人材セクター全般の採用需要動向への警戒感や中小型株の地合い悪化に押され下落基調が続いています。業績の急激な悪化というよりは需給面での売りが先行した結果であり、短期的には行き過ぎた下値模索の展開となっています。",
-              "risk_factors": [
-                "人材採用市場全体の鈍化に伴う売上回復の遅れ",
-                "中小型グロース・サービス株への資金流出",
-                "高配当利回りを下支えする業績進捗の下振れ懸念"
-              ],
-              "confidence": "medium",
-              "sources": [
-                "https://kabutan.jp/stock/?code=2379"
-              ],
-              "material_analysis": "直近で開示された固有の悪材料は見当たらず、セクター全体の環境懸念や需給要因による連れ安と判断されます。",
-              "fundamental_summary": "予想PERは約8倍台と割安圏に位置しており、配当利回りも5%台半ばと極めて高水準で強力な下値支持要因となります。年2回のQUOカード株主優待も個人投資家の保有インセンティブとして機能しています。売上成長の一服感は見られるものの、本業の収益力や財務基盤は健全に保たれており、致命的な業績毀損は見られません。インカム面での妙味と指標面の割安感から、下値リスクは限定的と考えられます。",
-              "technical_view": "節目となる1,650円前後の水準が心理的サポートとして機能しやすい位置にあり、反発時は1,750円付近の過去の保ち合い下限や主要移動平均線が戻り売りの抵抗帯として意識されます。",
-              "watch_points": [
-                "1,650円の節目での下げ止まりと反発の強さ",
-                "高配当利回りを背景としたインカム狙い・押し目買いの流入状況"
-              ],
-              "valuation_view": "cheap",
-              "dividend": {
-                "annual_yen": 96,
-                "yield_pct": 6.4,
-                "ex_date": "2027-02-25",
-                "payout_ratio_pct": 3.03
-              },
-              "earnings": {
-                "announcement_date": "2027-01-12",
-                "fiscal_year_end": "2027-02-28",
-                "fiscal_month": 2
-              },
-              "valuation": {
-                "sector": "Communication Services",
-                "industry": "Internet Content & Information",
-                "per": 46.7,
-                "forward_per": 7.4,
-                "pbr": 2.3,
-                "psr": 1.5,
-                "market_cap_oku": 775,
-                "price_yen": 1482,
-                "target_price_yen": 1400,
-                "target_upside_pct": -5.5,
-                "revenue_growth_pct": -9.4,
-                "profit_margin_pct": 3.23,
-                "roe_pct": 4.66,
-                "debt_to_equity": 2.8
-              },
-              "shareholder_benefit": "オリジナルQUOカード。100株以上。権利確定2月。",
-              "shareholder_benefit_detail": {
-                "source": "minkabu",
-                "kind": "オリジナルQUOカード",
-                "month": "2",
-                "yield_pct": "0.66",
-                "min_shares": 100,
-                "programs": [
-                  {
-                    "title": "オリジナルQUOカード",
-                    "tiers": [
-                      {
-                        "shares": "100株以上",
-                        "content": "500円相当（年間1,000円相当）",
-                        "note": "■贈呈時期 期末：定時株主総会終了後、期末配当金領収証と共に発送。 中間期：中間配当金領収証と共に発送。"
-                      },
-                      {
-                        "shares": "500株以上",
-                        "content": "1,000円相当（年間2,000円相当）",
-                        "note": ""
-                      }
-                    ]
-                  }
-                ],
-                "summary": "オリジナルQUOカード。100株以上。権利確定2月。",
-                "text": "オリジナルQUOカード。100株以上。権利確定2月\n・100株以上: 500円相当（年間1,000円相当）（■贈呈時期 期末：定時株主総会終了後、期末配当金領収証と共に発送。 中間期：中間配当金領収証と共に発送。）\n・500株以上: 1,000円相当（年間2,000円相当）"
-              }
-            }
-          },
-          {
-            "code": "2782",
-            "name": "セリア",
-            "mark": "新買",
-            "close": 4085
-          },
-          {
-            "code": "8194",
-            "name": "ライフコーポレーション",
-            "mark": "新買",
-            "close": 2354,
-            "quality": {
-              "code": "8194",
-              "stars": 4,
-              "background": "直近で企業固有の悪材料は出ておらず、内需・ディフェンシブセクター全般に対する利益確定売りや市場全体の地合い悪化による連れ安が主因と考えられます。人件費や物流コスト上昇への警戒感から一時的に売りが先行しているものの、過剰な売られすぎ水準まで押し込まれています。",
-              "risk_factors": [
-                "人件費や光熱費・物流コストのさらなる上昇による粗利率の悪化",
-                "消費者の節約志向の高まりに伴う客単価の下落圧力",
-                "内需株から主力大型株・景気敏感株への資金シフト継続"
-              ],
-              "confidence": "high",
-              "sources": [
-                "https://www.lifecorp.jp/ir/",
-                "https://minkabu.jp/stock/8194"
-              ],
-              "material_analysis": "目立った個別悪材料は確認されず、突発的な悪化懸念よりもセクター調整に伴う需給要因が色濃い状況です。",
-              "fundamental_summary": "食品スーパー国内最大手として、PB商品「スマイルライフ」等の強化により堅実な収益基盤と高いブランド力を誇ります。実績PERは11倍台、予想PERベースでは6倍前後と極めて割安な水準に放置されており、PBRも1.2倍台と下値抵抗力が期待できます。ROEは11.83%とセクター内でも良好な資本効率を維持しており、配当利回り約2.9%に加えて株主優待制度も下支え要因となります。次回決算（1Q）発表予想まで時間的な余裕があり、直近の決算跨ぎリスクが低い点も短期反発狙いには好条件です。",
-              "technical_view": "2,300円の心理的節目近辺まで下押しており、過去の保ち合い下限に接近してリバウンドが意識されやすい水準です。戻り局面では直前の揉み合い水準である2,450円から2,500円付近が目先の抵抗帯として意識されます。",
-              "watch_points": [
-                "2,300円の節目水準を割り込まずに下ヒゲ等で底打ちを確認できるか",
-                "既存店売上高の推移やPB商品比率の向上による採算維持状況"
-              ],
-              "valuation_view": "cheap",
-              "dividend": {
-                "annual_yen": 70,
-                "yield_pct": 2.55,
-                "ex_date": "2027-02-25",
-                "payout_ratio_pct": 32.53
-              },
-              "earnings": {
-                "announcement_date": "2025-07-07",
-                "announcement_date_end": "2025-07-11",
-                "fiscal_year_end": "2027-02-28",
-                "fiscal_month": 2,
-                "is_estimate": true
-              },
-              "valuation": {
-                "sector": "Consumer Defensive",
-                "industry": "Grocery Stores",
-                "per": 13.2,
-                "forward_per": 7.0,
-                "pbr": 1.48,
-                "psr": 0.27,
-                "market_cap_oku": 2384,
-                "price_yen": 2755,
-                "target_price_yen": 2825,
-                "target_upside_pct": 2.5,
-                "revenue_growth_pct": 1.3,
-                "earnings_growth_pct": -6.4,
-                "profit_margin_pct": 2.03,
-                "roe_pct": 11.83,
-                "debt_to_equity": 30.7
-              },
-              "shareholder_benefit": "自社商品券、PB商品。100株以上。権利確定2月。",
-              "shareholder_benefit_detail": {
-                "source": "minkabu",
-                "kind": "自社商品券、PB商品",
-                "month": "2",
-                "yield_pct": "---、配当利回りは2.54",
-                "min_shares": 100,
-                "programs": [
-                  {
-                    "title": "商品券、商品詰合せ、寄付※長期保有者向け",
-                    "tiers": [
-                      {
-                        "shares": "100株以上",
-                        "content": "【1年以上保有】 2,000円相当 【3年以上保有】 3,000円相当",
-                        "note": "◇以下より、いずれかを選択 1、ライフ商品券 2、ライフプライベートブランド商品詰合せセット 3、社会貢献活動団体へ寄付 ■継続保有期間について 基準日（毎年２月末日）の当社株主名簿に記載または記録されており、所定の年数以上継続して当社株式を保有（毎年２月末日、８月末日時点の当社株主名簿に同一の株主番号で所定の回数以上連続して記載または記録）されていることといたします。 1年以上継続保有：連続して3回以上 3年以上継続保有：連続して7回以上 ■贈呈時期 毎年8月上旬から順次"
-                      },
-                      {
-                        "shares": "500株以上",
-                        "content": "【1年以上保有】 3,000円相当 【3年以上保有】 4,000円相当",
-                        "note": ""
-                      },
-                      {
-                        "shares": "1,000株以上",
-                        "content": "【1年以上保有】 5,000円相当 【3年以上保有】 6,000円相当",
-                        "note": ""
-                      }
-                    ]
-                  }
-                ],
-                "summary": "自社商品券、PB商品。100株以上。権利確定2月。",
-                "text": "自社商品券、PB商品。100株以上。権利確定2月\n【商品券、商品詰合せ、寄付※長期保有者向け】\n・100株以上: 【1年以上保有】 2,000円相当 【3年以上保有】 3,000円相当（◇以下より、いずれかを選択 1、ライフ商品券 2、ライフプライベートブランド商品詰合せセット 3、社会貢献活動団体へ寄付 ■継続保有期間について 基準日（毎年２月末日）の当社株主名簿に記載または記録されており、所定の年数以上継続して当社株式を保有（毎年２月末日、８月末日時点の当社株主名簿に同一の株主番号で所定の回数以上連続して記載または記録）されていることといたします。 1年以上継続保有：連続して3回以上 3年以上継続保有：連続して7回以上 ■贈呈時期 毎年8月上旬から順次）\n・500株以上: 【1年以上保有】 3,000円相当 【3年以上保有】 4,000円相当\n・1,000株以上: 【1年以上保有】 5,000円相当 【3年以上保有】 6,000円相当"
-              }
-            }
-          }
-        ],
-        "sellback": []
-      },
-      {
-        "date": "2026-10-14",
-        "pnl": 0,
-        "new_buy_count": 2,
-        "sellback_count": 0,
-        "new_buy": [
-          {
-            "code": "5076",
-            "name": "インフロニア・ホールディングス",
-            "mark": "新買",
-            "close": 2279
-          },
-          {
-            "code": "8088",
-            "name": "岩谷産業",
-            "mark": "新買",
-            "close": 1957,
-            "quality": {
-              "code": "8088",
-              "stars": 4,
-              "background": "直近で企業価値を損なうような個別悪材料は確認されておらず、全体相場の波乱やエネルギー関連セクターの利益確定売りに伴う連れ安が主因と考えられます。直近の上昇トレンドに対する自然な自律調整の範囲内であり、需給悪化による一時的な押し目を形成しています。",
-              "risk_factors": [
-                "原油・LPガスなど資源価格の急激な変動に伴う採算悪化リスク",
-                "全体地合いの悪化継続に伴う節目1,900円の下抜け",
-                "為替の急激な円安による原料輸入コストの上昇"
-              ],
-              "confidence": "medium",
-              "sources": [],
-              "material_analysis": "目立った個別ニュースはなく本業のLPガス・水素関連ビジネスの事業環境に悪化は見られません。悪材料不在の中での下落であり、需給主導の売りは織り込みが進みつつあります。",
-              "fundamental_summary": "産業ガスやLPガスで国内屈指のシェアを誇り、直近の売上成長率は13.1%、ROEも17.33%と収益性・資本効率ともに高水準を維持しています。PBRは0.95倍と解散価値である1倍を割り込んでおり、バリュエーション面での割安感が強く下値抵抗力があります。配当利回りは約2.38%で配当性向は約14.5%と余力があり、株主還元強化の余地も残されています。業績基盤は堅固であり、短期的な下落局面はファンダメンタルズから見て過剰売りの水準と言えます。",
-              "technical_view": "心理的節目となる2,000円を下回ったものの、1,900円〜1,950円近辺は過去の揉み合いで形成された下値支持帯として機能しやすい水準です。上値は節目である2,000円ラインおよび直近高値水準が戻り抵抗として意識されます。",
-              "watch_points": [
-                "1,950円前後のサポートラインでの下げ止まりと出来高の推移",
-                "節目となる2,000円の大台回復に向けた戻りの勢い"
-              ],
-              "valuation_view": "cheap",
-              "dividend": {
-                "annual_yen": 50,
-                "yield_pct": 2.62,
-                "ex_date": "2027-03-30",
-                "payout_ratio_pct": 15.05
-              },
-              "earnings": {
-                "announcement_date": "2027-02-10",
-                "fiscal_year_end": "2027-03-31",
-                "fiscal_month": 3,
-                "is_estimate": true
-              },
-              "valuation": {
-                "sector": "Industrials",
-                "industry": "Conglomerates",
-                "per": 5.6,
-                "forward_per": 2.7,
-                "pbr": 0.88,
-                "psr": 0.44,
-                "market_cap_oku": 4279,
-                "price_yen": 1857,
-                "target_price_yen": 2052,
-                "target_upside_pct": 10.5,
-                "revenue_growth_pct": 20.4,
-                "earnings_growth_pct": 6.8,
-                "profit_margin_pct": 7.75,
-                "roe_pct": 16.91,
-                "debt_to_equity": 41.3
-              },
-              "shareholder_benefit": "なし"
-            }
-          }
-        ],
-        "sellback": []
-      },
-      {
-        "date": "2026-10-13",
-        "pnl": 0,
-        "new_buy_count": 3,
-        "sellback_count": 0,
-        "new_buy": [
-          {
-            "code": "1662",
-            "name": "石油資源開発",
-            "mark": "新買",
-            "close": 1720
-          },
-          {
-            "code": "3107",
-            "name": "ダイワボウホールディングス",
-            "mark": "新買",
-            "close": 3561
-          },
-          {
-            "code": "8174",
-            "name": "日本瓦斯",
-            "mark": "新買",
-            "close": 914
-          }
-        ],
-        "sellback": []
-      },
-      {
-        "date": "2026-10-09",
-        "pnl": 0,
-        "new_buy_count": 3,
-        "sellback_count": 0,
-        "new_buy": [
-          {
-            "code": "1719",
-            "name": "安藤ハザマ",
-            "mark": "新買",
-            "close": 1716,
-            "quality": {
-              "code": "1719",
-              "stars": 4,
-              "background": "直近において企業価値を損なうような個別の悪材料や下方修正などは確認されていません。今回の調整は全体相場の急変や建設セクター全般に対する利益確定売り、地合いの連れ安が主因と考えられます。本業の業績に構造的な問題がない中で売りが先行し、短期的にテクニカル上の過剰な売られ過ぎ水準に到達しています。",
-              "risk_factors": [
-                "資材価格高騰や人件費上昇に伴う建設工事採算の悪化リスク",
-                "株式市場全般の急落によるセクター連れ安の長期化",
-                "金利上昇局面に伴う建設関連銘柄への手控えムード"
-              ],
-              "confidence": "high",
-              "sources": [],
-              "material_analysis": "直近の個別材料は皆無であり、悪材料の出現による下落ではありません。増収増益の業績トレンドは継続しており、過剰売りの局面と判断されます。",
-              "fundamental_summary": "売上成長率12.4%・利益成長率34.8%と足元の業績は極めて堅調で、ROE15.94%と高い資本効率を実現しています。予想配当利回りは4.9%（年間84円）と高水準で、配当性向も42.18%と健全であり、株価下値でのインカム狙いの買い支えが強力に期待できます。PBR1.25倍とバリュエーションに過熱感はなく、アナリスト目標株価1,865円に対しても十分な割安感が残されています。次回決算発表までも期間があり、決算跨ぎのリスクを気にせず短期的な押し目反発を狙える良質なファンダメンタルズです。",
-              "technical_view": "終値1,715円周辺は過去の揉み合いや下値ブレイクを支えた心理的節目（1,700円ライン）の直上に位置し、強固なサポートとして機能しやすい水準です。上値の目途としては1,800円前後の節目や過去の戻り高値付近が主要な抵抗帯となります。",
-              "watch_points": [
-                "1,700円の節目ラインを割り込まずに下値を固められるか",
-                "全体相場の下げ止まりと建設セクターへの資金回帰",
-                "配当利回り4.9%に着目した買い支えが入るか"
-              ],
-              "valuation_view": "cheap",
-              "dividend": {
-                "annual_yen": 84,
-                "yield_pct": 4.79,
-                "ex_date": "2027-03-30",
-                "payout_ratio_pct": 35.45
-              },
-              "earnings": {
-                "announcement_date": "2027-02-12",
-                "fiscal_year_end": "2027-03-31",
-                "fiscal_month": 3,
-                "is_estimate": true
-              },
-              "valuation": {
-                "sector": "Industrials",
-                "industry": "Engineering & Construction",
-                "per": 7.6,
-                "forward_per": 18.3,
-                "pbr": 1.25,
-                "psr": 0.59,
-                "market_cap_oku": 2757,
-                "price_yen": 1756,
-                "target_price_yen": 1865,
-                "target_upside_pct": 6.2,
-                "revenue_growth_pct": 14.4,
-                "earnings_growth_pct": 1.18,
-                "profit_margin_pct": 7.78,
-                "roe_pct": 17.91,
-                "debt_to_equity": 13.1
-              },
-              "shareholder_benefit": "なし"
-            }
-          },
-          {
-            "code": "1925",
-            "name": "大和ハウス工業",
-            "mark": "新買",
-            "close": 2158
-          },
-          {
-            "code": "7282",
-            "name": "豊田合成",
-            "mark": "新買",
-            "close": 1056
           }
         ],
         "sellback": []
@@ -9388,70 +8529,93 @@
     "min_new_buy_count": 8,
     "market_regime_min_pct": -15.0,
     "market_regime_lookback_days": 20,
-    "market_return_20d": -4.48,
+    "market_return_20d": -2.19,
     "new_buy_count": 1,
     "rsi_oversold_count": 0,
     "exit_rsi": 70.0,
     "etf_rsi": {
-      "1321": 50.15,
-      "1306": 54.02
+      "1321": 24.01,
+      "1306": 23.54
     },
-    "active_rsi": 54.02,
+    "active_rsi": 23.54,
     "signal": null
   },
   "quality": {
-    "2782": {
-      "code": "2782",
-      "stars": 2,
-      "background": "11月度の月次売上高において既存店売上高が前年同月比101.6％にとどまり、これまでの好調推移から増収率が急減速したことが嫌気されて下落しています。特にこれまで売上を牽引してきたデザインシールなどのヒット商品の需要が一服したとの見方が広がり、下期計画の達成や業績モメンタムの悪化懸念から売りが膨らんでいます。",
+    "1928": {
+      "code": "1928",
+      "stars": 4,
+      "background": "一過性の要因による下落である。2027年1月期第3四半期累計の連結営業利益が大幅増益となるなど本業の業績は極めて好調に推移しているものの、市場が期待していた通期業績予想の上方修正が見送られたことで、短期的な出尽くし感から利益確定売りに押されている。通期計画の達成に向けた進捗は盤石であり、業績の根幹を損なう悪材料ではないため、好決算通過に伴う一時的な押し目形成と判断される。",
       "risk_factors": [
-        "シール関連など主力ヒット商材の一服による既存店客数のさらなる減少",
-        "為替の円安推移や原材料価格高騰による売上総利益率の悪化",
-        "100円均一価格維持による人件費・物流費上昇分の吸収遅れ"
+        "米欧など海外住宅市場における金利高止まりに伴う販売鈍化リスク",
+        "国内における建築資材価格・労務費の上昇による利益率の圧迫懸念",
+        "通期業績上方修正の見送りによる短期的な資金流入の一服"
       ],
       "confidence": "high",
       "sources": [
-        "https://www.release.tdnet.info/inbs/140120261207592340.pdf",
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBmaldwc2VPT3FIVjFaQi10WjhZa1ltUTZhSTFPYy02eXlOU0ZZVDMtZW5YSlIyWWVIWGJObVVjZ3FaY2l0eUtqZEltRXBnRlptSjY3a2FNQ2hfQjJ4Uy1KU1RqaTBqYnJzdDRmazdKeHJrUkVKa0I3NTBfOHJvdHJGY0NyYnc?oc=5"
+        "https://www.release.tdnet.info/inbs/140120261209594056.pdf",
+        "https://www.release.tdnet.info/inbs/140120261209594102.pdf"
       ],
-      "material_analysis": "11月既存店売上高の伸び鈍化（前年比1.6％増）および主力商材の販売減速が明確な悪材料として意識され、過度な成長期待が剥落して大幅下落につながっています。",
-      "fundamental_summary": "財務面では自己資本比率が高く実質無借金経営を継続しており、ROE18.5％と資本効率も優秀です。しかし予想PERは約25.6倍と小売業態としては割高感があり、成長継続が株価の前提となっていました。100円均一モデルの特性上、円安や原材料高による原価上昇を価格転嫁しづらいため、客数増や増収ペースの鈍化はダイレクトに利益率を圧迫するリスクがあります。年間配当80円（利回り約2.2％）で配当性向約32％と一定の還元水準にはあるものの、株価の下値防衛力としては弱く、業績動向への警戒が勝る状況です。",
-      "technical_view": "急落に伴い主要な移動平均線を下抜けしており、節目となる3,500円付近が下値サポートとして意識される水準です。上値は急落前の節目である3,800円前後が強い抵抗帯として意識されます。",
+      "drop_pattern": "one_off",
+      "drop_strength": "strong",
+      "material_analysis": "第3四半期累計で営業益が大幅増と好決算を開示した一方、通期計画据え置きが短期的な利確売りを誘引した。代表取締役の異動も開示されたが、本業の収益基盤や財務健全性は損なわれていない。",
+      "fundamental_summary": "予想PER8.8倍、PBR0.98倍と解散価値をわずかに下回る割安なバリュエーション水準にある。配当利回りは4.51%（年間146円）とインカムゲインの魅力が極めて高く、配当性向も約37.7%と株主還元の余力は十分である。ROEは12.03%と資本効率が高く、住宅・不動産業界大手の強固な財務体質と高収益性を両立している。次回本決算発表（2027年3月予定）まで業績進捗の良さを背景にした底堅い推移が期待できる。",
+      "technical_view": "株価は3,300円台前半に位置しており、PBR1倍水準の節目となる3,300円台近辺が強固な下値サポート帯として意識される。反発局面では直近の心理的節目となる3,500円やアナリスト目標株価水準である3,700円処が上値抵抗線となる。",
       "watch_points": [
-        "12月度以降の月次売上高における既存店売上および客数の回復ペース",
-        "下期計画の進捗状況と原価率抑制に向けた商品開発・構成の見直し"
+        "第4四半期の進捗に伴う通期計画の上振れ着地や期末配当の増額可能性",
+        "新体制下における海外事業の成長戦略および次期ガイダンスの水準"
       ],
-      "valuation_view": "expensive",
+      "valuation_view": "cheap",
       "dividend": {
-        "annual_yen": 80,
-        "yield_pct": 2.16,
-        "ex_date": "2027-03-30",
-        "payout_ratio_pct": 32.24
+        "annual_yen": 146,
+        "yield_pct": 4.51,
+        "ex_date": "2027-01-28",
+        "payout_ratio_pct": 37.72
       },
       "earnings": {
-        "announcement_date": "2025-07-29",
-        "announcement_date_end": "2025-08-04",
-        "fiscal_year_end": "2027-03-31",
-        "fiscal_month": 3
+        "announcement_date": "2027-03-11",
+        "fiscal_year_end": "2027-01-31",
+        "fiscal_month": 1,
+        "is_estimate": true
       },
       "valuation": {
-        "sector": "Consumer Defensive",
-        "industry": "Discount Stores",
-        "per": 14.8,
-        "forward_per": 25.6,
-        "pbr": 2.34,
-        "psr": 0.84,
-        "market_cap_oku": 2303,
-        "price_yen": 3675,
-        "target_price_yen": 4521,
-        "target_upside_pct": 23.0,
-        "revenue_growth_pct": 13.4,
-        "earnings_growth_pct": 44.5,
-        "profit_margin_pct": 6.25,
-        "roe_pct": 18.51,
-        "debt_to_equity": 0.7
+        "sector": "Consumer Cyclical",
+        "industry": "Residential Construction",
+        "per": 8.7,
+        "forward_per": 8.8,
+        "pbr": 0.98,
+        "psr": 0.51,
+        "market_cap_oku": 21508,
+        "price_yen": 3317,
+        "target_price_yen": 3716,
+        "target_upside_pct": 12.0,
+        "revenue_growth_pct": 11.1,
+        "earnings_growth_pct": -17.7,
+        "profit_margin_pct": 5.82,
+        "roe_pct": 12.03,
+        "debt_to_equity": 77.2
       },
-      "shareholder_benefit": "なし"
+      "shareholder_benefit": "新潟県魚沼産コシヒカリ。1000株以上。権利確定1月。",
+      "shareholder_benefit_detail": {
+        "source": "minkabu",
+        "kind": "新潟県魚沼産コシヒカリ",
+        "month": "1",
+        "yield_pct": "---、配当利回りは4.37",
+        "min_shares": 1000,
+        "programs": [
+          {
+            "title": "新潟県魚沼産コシヒカリ",
+            "tiers": [
+              {
+                "shares": "1,000株以上",
+                "content": "5㎏",
+                "note": "※魚沼産コシヒカリ（新米）の収穫状況等により、贈呈品を魚沼産以外のコシヒカリ（新米）に変更することがある。 ■贈呈時期 毎年10月下旬から11月初旬にかけて贈呈。"
+              }
+            ]
+          }
+        ],
+        "summary": "新潟県魚沼産コシヒカリ。1000株以上。権利確定1月。",
+        "text": "新潟県魚沼産コシヒカリ。1000株以上。権利確定1月\n・1,000株以上: 5㎏（※魚沼産コシヒカリ（新米）の収穫状況等により、贈呈品を魚沼産以外のコシヒカリ（新米）に変更することがある。 ■贈呈時期 毎年10月下旬から11月初旬にかけて贈呈。）"
+      }
     }
   },
   "runtime": {
